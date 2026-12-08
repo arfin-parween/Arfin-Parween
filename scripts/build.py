@@ -91,6 +91,7 @@ def stat(x, y, big, small, size=36):
 
 # ---------------------------------------------------------------- HERO
 ARCH = "M885 370 V205 A105 105 0 0 1 1095 205 V370 Z"   # photo frame: 210 wide, rounded top
+INNER = "M909 350 V203 A81 81 0 0 1 1071 203 V350 Z"   # the photo itself: inset 24px inside the frame
 GOLD = "#E8BE8E"
 
 
@@ -106,7 +107,8 @@ def hero():
     <linearGradient id="rule2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{ACCENT}" stop-opacity="0"/><stop offset=".25" stop-color="{ACCENT2}"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/></linearGradient>
     <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".35"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></radialGradient>
     <radialGradient id="warm" cx="25%" cy="90%" r="60%"><stop offset="0" stop-color="{DEEP}" stop-opacity=".45"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/></radialGradient>
-    <clipPath id="photo"><path d="{ARCH}"/></clipPath>
+    <clipPath id="photo"><path d="{INNER}"/></clipPath>
+    <linearGradient id="mat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3C2E6" stop-opacity=".22"/><stop offset="1" stop-color="{DEEP}" stop-opacity=".35"/></linearGradient>
     <linearGradient id="tint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0B4E2"/><stop offset=".55" stop-color="#E9A9D9" stop-opacity=".55"/><stop offset="1" stop-color="#C77BB8" stop-opacity=".3"/></linearGradient>"""
     css = """
     .live, .cursor { animation: live 1.1s steps(1) infinite; }
@@ -149,12 +151,13 @@ def hero():
     <path d="M1105 215 V380 H895" fill="none" stroke="{GOLD}" stroke-opacity=".75"/>
     <path d="M884 282 H870 V304" fill="none" stroke="{ACCENT2}" stroke-opacity=".7"/>
     <path d="M1092 392 H1116 V370" fill="none" stroke="{GOLD}" stroke-opacity=".6"/>
+    <path d="{ARCH}" fill="url(#mat)"/>
     <g clip-path="url(#photo)">
-      <image href="data:image/webp;base64,{photo}" x="615" y="-21" width="600" height="600"/>
-      <rect x="885" y="100" width="210" height="270" fill="url(#tint)" style="mix-blend-mode:multiply"/>
-      <rect x="885" y="100" width="210" height="270" fill="{DEEP}" fill-opacity=".06"/>
-      <rect x="885" y="100" width="210" height="270" fill="url(#fade)"/>
+      <image href="data:image/webp;base64,{photo}" x="752" y="58" width="380" height="380"/>
+      <rect x="909" y="122" width="162" height="228" fill="url(#tint)" style="mix-blend-mode:multiply"/>
+      <rect x="909" y="122" width="162" height="228" fill="url(#fade)"/>
     </g>
+    <path d="{INNER}" fill="none" stroke="{ACCENT2}" stroke-opacity=".5"/>
     <path d="{ARCH}" fill="none" stroke="{ACCENT2}" stroke-opacity=".55"/>
     <g transform="translate(874 396)">
       <rect width="232" height="32" rx="16" fill="{BG0}" fill-opacity=".7" stroke="{LINE}"/>
