@@ -60,9 +60,7 @@
 <img src="assets/toolkit.svg" width="100%" alt="Languages: Python, Java, Scala, SQL. Data: Spark, PySpark, Airflow, Hadoop, PostgreSQL. AI: LLMs, fine-tuning, agents, Claude skills, Llama 3.3. Backend and cloud: FastAPI, SQLAlchemy, AWS, Linux, Git.">
 
 <img src="assets/title-07.svg" width="100%" alt="07 Commit log: A year of building.">
-<p align="center">
-  <img src="https://raw.githubusercontent.com/arfin-parween/Arfin-Parween/output/snake.svg" width="100%" alt="Animated snake eating my GitHub contributions over the past year. Re-rendered daily.">
-</p>
+<img src="assets/commit-log.svg" width="100%" alt="My GitHub contributions over the past year, with totals, active days, longest streak and busiest day, and a snake that eats the squares. Re-rendered daily.">
 
 <img src="assets/title-08.svg" width="100%" alt="08 Connect: Let's make something worth explaining.">
 
