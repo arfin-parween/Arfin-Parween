@@ -3,10 +3,10 @@
 </a>
 
 <p align="center">
-  <a href="https://www.youtube.com/@StartPracticing"><img src="https://img.shields.io/badge/YouTube-Start_Practicing-5B43A3?style=for-the-badge&labelColor=0B080F&logo=youtube&logoColor=FF5A52" alt="YouTube channel Start Practicing"></a>
-  <a href="https://arfin-parween.github.io/"><img src="https://img.shields.io/badge/Website-arfin--parween.github.io-5B43A3?style=for-the-badge&labelColor=0B080F&logo=githubpages&logoColor=F6F2FA" alt="Personal website"></a>
-  <a href="https://www.linkedin.com/in/arfin-parween/"><img src="https://img.shields.io/badge/LinkedIn-arfin--parween-5B43A3?style=for-the-badge&labelColor=0B080F&logo=linkedin&logoColor=F6F2FA" alt="LinkedIn profile"></a>
-  <a href="https://topmate.io/arfinparween"><img src="https://img.shields.io/badge/Mentoring-Topmate-5B43A3?style=for-the-badge&labelColor=0B080F&logo=googlemeet&logoColor=F6F2FA" alt="Book a mentoring session on Topmate"></a>
+  <a href="https://www.youtube.com/@StartPracticing"><img src="https://img.shields.io/badge/YouTube-Start_Practicing-8E2C85?style=for-the-badge&labelColor=14081B&logo=youtube&logoColor=FF5A52" alt="YouTube channel Start Practicing"></a>
+  <a href="https://arfin-parween.github.io/"><img src="https://img.shields.io/badge/Website-arfin--parween.github.io-8E2C85?style=for-the-badge&labelColor=14081B&logo=githubpages&logoColor=F6F2FA" alt="Personal website"></a>
+  <a href="https://www.linkedin.com/in/arfin-parween/"><img src="https://img.shields.io/badge/LinkedIn-arfin--parween-8E2C85?style=for-the-badge&labelColor=14081B&logo=linkedin&logoColor=F6F2FA" alt="LinkedIn profile"></a>
+  <a href="https://topmate.io/arfinparween"><img src="https://img.shields.io/badge/Mentoring-Topmate-8E2C85?style=for-the-badge&labelColor=14081B&logo=googlemeet&logoColor=F6F2FA" alt="Book a mentoring session on Topmate"></a>
 </p>
 
 <img src="assets/title-01.svg" width="100%" alt="01 About: Hello, I'm Arfin.">
@@ -16,41 +16,41 @@
 <img src="assets/recognition.svg" width="100%" alt="300K+ YouTube subscribers with a Silver Play Button; TEDxKARE talk, October 2026; Topmate mentor rated 4.6 out of 5 from 26 reviews; SQL 50 LeetCode repo with 72 stars.">
 
 <p align="center">
-  <a href="https://www.ted.com/tedx/events/68505"><img src="https://img.shields.io/badge/TEDx-TEDxKARE_2026-2E1F55?style=for-the-badge&labelColor=0B080F&logo=ted&logoColor=FF5A52" alt="TEDxKARE event page"></a>
-  <a href="https://medium.com/@arfinparween"><img src="https://img.shields.io/badge/Medium-Articles-2E1F55?style=for-the-badge&labelColor=0B080F&logo=medium&logoColor=F6F2FA" alt="Articles on Medium"></a>
+  <a href="https://www.ted.com/tedx/events/68505"><img src="https://img.shields.io/badge/TEDx-TEDxKARE_2026-4E1C55?style=for-the-badge&labelColor=14081B&logo=ted&logoColor=FF5A52" alt="TEDxKARE event page"></a>
+  <a href="https://medium.com/@arfinparween"><img src="https://img.shields.io/badge/Medium-Articles-4E1C55?style=for-the-badge&labelColor=14081B&logo=medium&logoColor=F6F2FA" alt="Articles on Medium"></a>
 </p>
 
 <img src="assets/title-03.svg" width="100%" alt="03 Teaching: Hard subjects, made simple.">
 <a href="https://www.youtube.com/@StartPracticing/playlists"><img src="assets/teaching.svg" width="100%" alt="Start Practicing playlists by lesson count: Operation Research 90, Data Structures and Algorithms 69, Numerical Methods 68, LeetCode Top SQL 50, Operating Systems 33, Probability 25, Recurrence Relations 14, MS Excel 14, Time and Space Complexity 11."></a>
 
 <p align="center">
-  <a href="https://github.com/arfin-parween/SQL-50-Leetcode-"><img src="https://img.shields.io/badge/Repo-SQL_50_LeetCode-2E1F55?style=for-the-badge&labelColor=0B080F&logo=github&logoColor=F6F2FA" alt="SQL 50 LeetCode repository"></a>
-  <a href="https://github.com/arfin-parween/LLM-Notes"><img src="https://img.shields.io/badge/Repo-LLM_Notes-2E1F55?style=for-the-badge&labelColor=0B080F&logo=github&logoColor=F6F2FA" alt="LLM Notes repository"></a>
-  <a href="https://www.youtube.com/@StartPracticing/playlists"><img src="https://img.shields.io/badge/Watch-All_playlists-2E1F55?style=for-the-badge&labelColor=0B080F&logo=youtube&logoColor=FF5A52" alt="All Start Practicing playlists"></a>
+  <a href="https://github.com/arfin-parween/SQL-50-Leetcode-"><img src="https://img.shields.io/badge/Repo-SQL_50_LeetCode-4E1C55?style=for-the-badge&labelColor=14081B&logo=github&logoColor=F6F2FA" alt="SQL 50 LeetCode repository"></a>
+  <a href="https://github.com/arfin-parween/LLM-Notes"><img src="https://img.shields.io/badge/Repo-LLM_Notes-4E1C55?style=for-the-badge&labelColor=14081B&logo=github&logoColor=F6F2FA" alt="LLM Notes repository"></a>
+  <a href="https://www.youtube.com/@StartPracticing/playlists"><img src="https://img.shields.io/badge/Watch-All_playlists-4E1C55?style=for-the-badge&labelColor=14081B&logo=youtube&logoColor=FF5A52" alt="All Start Practicing playlists"></a>
 </p>
 
 <img src="assets/title-04.svg" width="100%" alt="04 Selected work: Things I've built.">
 
 <a href="https://github.com/arfin-parween/proactive-ai-companion"><img src="assets/project-companion.svg" width="100%" alt="Proactive AI Companion: a chat companion that messages you first, four check-ins a day, one follow-up after five minutes and then stops. FastAPI, SQLAlchemy, Llama 3.3, PWA push notifications."></a>
 <p align="center">
-  <a href="https://github.com/arfin-parween/proactive-ai-companion"><img src="https://img.shields.io/badge/Repository-proactive--ai--companion-2E1F55?style=for-the-badge&labelColor=0B080F&logo=github&logoColor=F6F2FA" alt="Proactive AI Companion repository"></a>
+  <a href="https://github.com/arfin-parween/proactive-ai-companion"><img src="https://img.shields.io/badge/Repository-proactive--ai--companion-4E1C55?style=for-the-badge&labelColor=14081B&logo=github&logoColor=F6F2FA" alt="Proactive AI Companion repository"></a>
 </p>
 
 <a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="assets/project-skills.svg" width="100%" alt="30 Days of Claude Skills: one Claude skill a day, each with a runnable before-and-after demo."></a>
 <p align="center">
-  <a href="https://github.com/arfin-parween/tests-that-bite"><img src="https://img.shields.io/badge/Day_1-tests--that--bite-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 1: tests-that-bite"></a>
-  <a href="https://github.com/arfin-parween/bill-shock"><img src="https://img.shields.io/badge/Day_2-bill--shock-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 2: bill-shock"></a>
-  <a href="https://github.com/arfin-parween/penny-drift"><img src="https://img.shields.io/badge/Day_3-penny--drift-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 3: penny-drift"></a>
-  <a href="https://github.com/arfin-parween/migration-rehearsal"><img src="https://img.shields.io/badge/Day_4-migration--rehearsal-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 4: migration-rehearsal"></a>
-  <a href="https://github.com/arfin-parween/works-in-my-timezone"><img src="https://img.shields.io/badge/Day_5-works--in--my--timezone-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 5: works-in-my-timezone"></a>
-  <a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="https://img.shields.io/badge/All_skills-30--days--of--claude--skills-5B43A3?style=flat-square&labelColor=0B080F&logo=github" alt="All 30 skills"></a>
+  <a href="https://github.com/arfin-parween/tests-that-bite"><img src="https://img.shields.io/badge/Day_1-tests--that--bite-4E1C55?style=flat-square&labelColor=14081B" alt="Day 1: tests-that-bite"></a>
+  <a href="https://github.com/arfin-parween/bill-shock"><img src="https://img.shields.io/badge/Day_2-bill--shock-4E1C55?style=flat-square&labelColor=14081B" alt="Day 2: bill-shock"></a>
+  <a href="https://github.com/arfin-parween/penny-drift"><img src="https://img.shields.io/badge/Day_3-penny--drift-4E1C55?style=flat-square&labelColor=14081B" alt="Day 3: penny-drift"></a>
+  <a href="https://github.com/arfin-parween/migration-rehearsal"><img src="https://img.shields.io/badge/Day_4-migration--rehearsal-4E1C55?style=flat-square&labelColor=14081B" alt="Day 4: migration-rehearsal"></a>
+  <a href="https://github.com/arfin-parween/works-in-my-timezone"><img src="https://img.shields.io/badge/Day_5-works--in--my--timezone-4E1C55?style=flat-square&labelColor=14081B" alt="Day 5: works-in-my-timezone"></a>
+  <a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="https://img.shields.io/badge/All_skills-30--days--of--claude--skills-8E2C85?style=flat-square&labelColor=14081B&logo=github" alt="All 30 skills"></a>
 </p>
 
 <img src="assets/project-oss.svg" width="100%" alt="Open source: merged PR #357 to opensearch-mcp-server-py; PRs in review to simonw/llm and apache/airflow.">
 <p align="center">
-  <a href="https://github.com/opensearch-project/opensearch-mcp-server-py/pull/357"><img src="https://img.shields.io/badge/Merged-opensearch--mcp_%23357-5B43A3?style=flat-square&labelColor=0B080F&logo=github" alt="Merged PR to opensearch-mcp-server-py"></a>
-  <a href="https://github.com/simonw/llm/pull/2006"><img src="https://img.shields.io/badge/PR-simonw%2Fllm_%232006-2E1F55?style=flat-square&labelColor=0B080F&logo=github" alt="PR to simonw/llm"></a>
-  <a href="https://github.com/apache/airflow/pull/78101"><img src="https://img.shields.io/badge/PR-apache%2Fairflow_%2378101-2E1F55?style=flat-square&labelColor=0B080F&logo=github" alt="PR to apache/airflow"></a>
+  <a href="https://github.com/opensearch-project/opensearch-mcp-server-py/pull/357"><img src="https://img.shields.io/badge/Merged-opensearch--mcp_%23357-8E2C85?style=flat-square&labelColor=14081B&logo=github" alt="Merged PR to opensearch-mcp-server-py"></a>
+  <a href="https://github.com/simonw/llm/pull/2006"><img src="https://img.shields.io/badge/PR-simonw%2Fllm_%232006-4E1C55?style=flat-square&labelColor=14081B&logo=github" alt="PR to simonw/llm"></a>
+  <a href="https://github.com/apache/airflow/pull/78101"><img src="https://img.shields.io/badge/PR-apache%2Fairflow_%2378101-4E1C55?style=flat-square&labelColor=14081B&logo=github" alt="PR to apache/airflow"></a>
 </p>
 
 <img src="assets/title-05.svg" width="100%" alt="05 Experience: Where I've worked.">
@@ -67,12 +67,12 @@
 <img src="assets/title-08.svg" width="100%" alt="08 Connect: Let's make something worth explaining.">
 
 <p align="center">
-  <a href="mailto:wbstartpracticing@gmail.com"><img src="https://img.shields.io/badge/Email-wbstartpracticing@gmail.com-5B43A3?style=for-the-badge&labelColor=0B080F&logo=gmail&logoColor=F6F2FA" alt="Email wbstartpracticing@gmail.com"></a>
-  <a href="https://www.youtube.com/@StartPracticing"><img src="https://img.shields.io/badge/YouTube-@StartPracticing-5B43A3?style=for-the-badge&labelColor=0B080F&logo=youtube&logoColor=FF5A52" alt="YouTube"></a>
-  <a href="https://x.com/StartPracticing"><img src="https://img.shields.io/badge/X-@StartPracticing-5B43A3?style=for-the-badge&labelColor=0B080F&logo=x&logoColor=F6F2FA" alt="X profile"></a>
-  <a href="https://www.instagram.com/arfin_nezami/"><img src="https://img.shields.io/badge/Instagram-arfin__nezami-5B43A3?style=for-the-badge&labelColor=0B080F&logo=instagram&logoColor=F6F2FA" alt="Instagram"></a>
-  <a href="https://www.linkedin.com/in/arfin-parween/"><img src="https://img.shields.io/badge/LinkedIn-arfin--parween-5B43A3?style=for-the-badge&labelColor=0B080F&logo=linkedin&logoColor=F6F2FA" alt="LinkedIn"></a>
-  <a href="https://topmate.io/arfinparween"><img src="https://img.shields.io/badge/Topmate-Book_a_call-5B43A3?style=for-the-badge&labelColor=0B080F&logo=googlemeet&logoColor=F6F2FA" alt="Topmate"></a>
+  <a href="mailto:wbstartpracticing@gmail.com"><img src="https://img.shields.io/badge/Email-wbstartpracticing@gmail.com-8E2C85?style=for-the-badge&labelColor=14081B&logo=gmail&logoColor=F6F2FA" alt="Email wbstartpracticing@gmail.com"></a>
+  <a href="https://www.youtube.com/@StartPracticing"><img src="https://img.shields.io/badge/YouTube-@StartPracticing-8E2C85?style=for-the-badge&labelColor=14081B&logo=youtube&logoColor=FF5A52" alt="YouTube"></a>
+  <a href="https://x.com/StartPracticing"><img src="https://img.shields.io/badge/X-@StartPracticing-8E2C85?style=for-the-badge&labelColor=14081B&logo=x&logoColor=F6F2FA" alt="X profile"></a>
+  <a href="https://www.instagram.com/arfin_nezami/"><img src="https://img.shields.io/badge/Instagram-arfin__nezami-8E2C85?style=for-the-badge&labelColor=14081B&logo=instagram&logoColor=F6F2FA" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/arfin-parween/"><img src="https://img.shields.io/badge/LinkedIn-arfin--parween-8E2C85?style=for-the-badge&labelColor=14081B&logo=linkedin&logoColor=F6F2FA" alt="LinkedIn"></a>
+  <a href="https://topmate.io/arfinparween"><img src="https://img.shields.io/badge/Topmate-Book_a_call-8E2C85?style=for-the-badge&labelColor=14081B&logo=googlemeet&logoColor=F6F2FA" alt="Topmate"></a>
 </p>
 
 <a href="https://arfin-parween.github.io/">

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="07 Commit log: A year of building.">
   <title>07 Commit log: A year of building.</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120D18"/><stop offset="1" stop-color="#0B080F"/></linearGradient>
-    <radialGradient id="glow" cx="85%" cy="20%" r="60%"><stop offset="0" stop-color="#5B43A3" stop-opacity=".45"/><stop offset="1" stop-color="#5B43A3" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#B79AFF" stroke-opacity=".06"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A1034"/><stop offset="1" stop-color="#14081B"/></linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="70%"><stop offset="0" stop-color="#8E2C85" stop-opacity=".7"/><stop offset="1" stop-color="#8E2C85" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#E39BDF" stroke-opacity=".06"/></pattern>
     <clipPath id="frame"><rect width="1200" height="128" rx="18"/></clipPath>
     
-    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0"><stop offset="0" stop-color="#B79AFF"/><stop offset=".6" stop-color="#5B43A3"/><stop offset="1" stop-color="#5B43A3" stop-opacity="0"/></linearGradient>
-    <radialGradient id="pulse"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#B79AFF" stop-opacity=".6"/><stop offset="1" stop-color="#B79AFF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0"><stop offset="0" stop-color="#E39BDF"/><stop offset=".6" stop-color="#8E2C85"/><stop offset="1" stop-color="#8E2C85" stop-opacity="0"/></linearGradient>
+    <radialGradient id="pulse"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#E39BDF" stop-opacity=".6"/><stop offset="1" stop-color="#E39BDF" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -26,14 +26,14 @@
     <rect width="1200" height="128" fill="url(#bg)"/>
     <rect width="1200" height="128" fill="url(#glow)"/>
 
-    <g class="in"><text class="mono" x="40" y="38" font-size="13" letter-spacing="3" fill="#B79AFF"><tspan fill="#D9CCFF">07</tspan>   COMMIT LOG</text></g>
-    <g class="in d1"><text class="serif" x="38" y="88" font-size="44" font-weight="300" letter-spacing="-1" fill="#F6F2FA">A year of <tspan font-style="italic" fill="#D9CCFF">building.</tspan></text></g>
-    <g class="in d2"><text class="mono" x="1160" y="38" text-anchor="end" font-size="12" letter-spacing="2.4" fill="#B5A9C2">UPDATED DAILY</text></g>
+    <g class="in"><text class="mono" x="40" y="38" font-size="13" letter-spacing="3" fill="#E39BDF"><tspan fill="#F6D3F0">07</tspan>   COMMIT LOG</text></g>
+    <g class="in d1"><text class="serif" x="38" y="88" font-size="44" font-weight="300" letter-spacing="-1" fill="#FBF2F8">A year of <tspan font-style="italic" fill="#F6D3F0">building.</tspan></text></g>
+    <g class="in d2"><text class="mono" x="1160" y="38" text-anchor="end" font-size="12" letter-spacing="2.4" fill="#CDB2CC">UPDATED DAILY</text></g>
     <path class="draw" d="M40 108 H1160" stroke="url(#rule)"/>
     <circle cx="40" cy="108" r="7" fill="url(#pulse)" opacity="0">
       <animate attributeName="cx" values="40;1160" dur="6s" begin="2.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
       <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6s" begin="2.2s" repeatCount="indefinite"/>
     </circle>
   </g>
-  <rect x=".5" y=".5" width="1199" height="127" rx="18" fill="none" stroke="#30283A"/>
+  <rect x=".5" y=".5" width="1199" height="127" rx="18" fill="none" stroke="#4A2552"/>
 </svg>

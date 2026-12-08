@@ -27,8 +27,8 @@ PLAYLISTS = [               # (name, lessons) from the Start Practicing channel
 ]
 
 # ---------------------------------------------------------------- PALETTE (from arfin-parween.github.io)
-BG0, BG1, PANEL, ROW, LINE = "#0B080F", "#120D18", "#141018", "#1C1722", "#30283A"
-FG, SOFT, ACCENT, ACCENT2, DEEP, RED = "#F6F2FA", "#B5A9C2", "#B79AFF", "#D9CCFF", "#5B43A3", "#FF5A52"
+BG0, BG1, PANEL, ROW, LINE = "#14081B", "#2A1034", "#1F0E29", "#2C1538", "#4A2552"
+FG, SOFT, ACCENT, ACCENT2, DEEP, RED = "#FBF2F8", "#CDB2CC", "#E39BDF", "#F6D3F0", "#8E2C85", "#FF5A6E"
 
 FONTS = """
     .serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -54,7 +54,7 @@ def svg(name, w, h, label, body, extra_defs="", extra_css=""):
   <title>{e(label)}</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{BG1}"/><stop offset="1" stop-color="{BG0}"/></linearGradient>
-    <radialGradient id="glow" cx="85%" cy="20%" r="60%"><stop offset="0" stop-color="{DEEP}" stop-opacity=".45"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="70%"><stop offset="0" stop-color="{DEEP}" stop-opacity=".7"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/></radialGradient>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="{ACCENT}" stroke-opacity=".06"/></pattern>
     <clipPath id="frame"><rect width="{w}" height="{h}" rx="18"/></clipPath>
     {extra_defs}
@@ -90,6 +90,9 @@ def stat(x, y, big, small, size=36):
 
 
 # ---------------------------------------------------------------- HERO
+ARCH = "M865 400 V195 A125 125 0 0 1 1115 195 V400 Z"   # photo frame: 250 wide, rounded top
+
+
 def hero():
     photo = base64.b64encode((ROOT / "assets" / "photo.webp").read_bytes()).decode()
     defs = f"""
@@ -98,40 +101,63 @@ def hero():
       <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="0 0;800 0;800 0" keyTimes="0;.35;1" dur="8s" begin="2.5s" repeatCount="indefinite"/>
     </linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="{BG0}" stop-opacity="0"/><stop offset="1" stop-color="{BG0}" stop-opacity=".85"/></linearGradient>
-    <clipPath id="photo"><rect x="700" y="30" width="460" height="460" rx="22"/></clipPath>"""
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".7" stop-color="{DEEP}" stop-opacity="0"/><stop offset="1" stop-color="{BG1}" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="rule2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{ACCENT}" stop-opacity="0"/><stop offset=".25" stop-color="{ACCENT2}"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/></linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".35"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="warm" cx="25%" cy="90%" r="60%"><stop offset="0" stop-color="{DEEP}" stop-opacity=".45"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/></radialGradient>
+    <clipPath id="photo"><path d="{ARCH}"/></clipPath>"""
     css = """
-    .live { animation: live 1.6s ease-in-out infinite; }
-    @keyframes live { 50% { opacity: .25; } }
-    @media (prefers-reduced-motion: reduce) { .live { animation: none; } }"""
+    .live, .cursor { animation: live 1.1s steps(1) infinite; }
+    @keyframes live { 50% { opacity: 0; } }
+    .spin { transform-origin: 990px 245px; animation: spin 60s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .live, .cursor, .spin { animation: none; } }"""
+    orbit_labels = "\n".join(
+        f'<g><circle cx="{x}" cy="{y}" r="3.5" fill="{ACCENT2}"/><text class="mono" x="{x + (12 if a == "start" else -12)}" y="{y + 4}" '
+        f'text-anchor="{a}" font-size="11.5" letter-spacing="2" fill="{SOFT}">{t}</text></g>'
+        for t, x, y, a in [("YOUTUBE", 856, 110, "end"), ("AI", 1158, 160, "start"), ("DATA", 1124, 379, "start"), ("TEDx", 812, 300, "end")])
     body = f"""
-    <rect x="0" width="660" height="520" fill="url(#grid)" opacity=".7"/>
+    <rect width="1200" height="520" fill="url(#warm)"/>
+    <rect x="760" width="440" height="470" fill="url(#grid)" opacity=".8"/>
     <g class="in">
-      <text class="mono" x="64" y="84" font-size="13" letter-spacing="3" fill="{ACCENT}">SOFTWARE &amp; AI ENGINEER  ·  BENGALURU</text>
+      <rect x="60" y="40" width="300" height="36" rx="18" fill="{BG0}" fill-opacity=".55" stroke="{LINE}"/>
+      <circle cx="80" cy="58" r="4" fill="{ACCENT}"/>
+      <text class="mono" x="94" y="63" font-size="13.5" fill="{SOFT}">~/arfin $ <tspan fill="{FG}" font-weight="700">teach --simply</tspan></text>
+      <rect class="cursor" x="338" y="49" width="7" height="18" fill="{ACCENT2}"/>
     </g>
-    <g class="in d1"><text class="serif" x="60" y="178" font-size="96" font-weight="300" letter-spacing="-3" fill="{FG}">Arfin</text></g>
-    <g class="in d2"><text class="serif" x="60" y="268" font-size="96" font-style="italic" font-weight="300" letter-spacing="-3" fill="url(#name)">Parween.</text></g>
-    <text class="serif" x="60" y="268" font-size="96" font-style="italic" font-weight="300" letter-spacing="-3" fill="url(#sheen)">Parween.</text>
-    <g class="in d3">
-      <text class="sans" x="64" y="320" font-size="21" fill="{SOFT}">I build software and AI systems, and I teach</text>
-      <text class="sans" x="64" y="348" font-size="21" fill="{SOFT}">computer science free on YouTube.</text>
-      <line class="draw" x1="64" y1="384" x2="640" y2="384" stroke="{ACCENT}" stroke-opacity=".3"/>
-    </g>
+    <g class="in d1"><line x1="62" y1="121" x2="96" y2="121" stroke="{ACCENT}"/>
+      <text class="mono" x="108" y="126" font-size="13" letter-spacing="3.5" fill="{ACCENT}">SOFTWARE &amp; AI ENGINEER  ·  YOUTUBER  ·  TEDx SPEAKER</text></g>
+    <g class="in d2"><text class="serif" x="58" y="212" font-size="92" font-weight="300" letter-spacing="-3" fill="{FG}">Arfin</text></g>
+    <g class="in d3"><text class="serif" x="58" y="300" font-size="92" font-style="italic" font-weight="300" letter-spacing="-3" fill="url(#name)">Parween.</text></g>
+    <text class="serif" x="58" y="300" font-size="92" font-style="italic" font-weight="300" letter-spacing="-3" fill="url(#sheen)">Parween.</text>
+    <line class="draw" x1="62" y1="336" x2="760" y2="336" stroke="url(#rule2)" stroke-width="1.5"/>
     <g class="in d4">
-      {stat(64, 432, SUBSCRIBERS, "YouTube subscribers", 40)}
-      {stat(270, 432, "TEDx", "speaker, TEDxKARE 2026", 40)}
-      {stat(490, 432, "370+", "free lessons", 40)}
+      <text class="serif" x="62" y="380" font-size="25" font-style="italic" fill="{ACCENT2}">Learn it. Build it. Explain it.</text>
+      <text class="sans" x="62" y="418" font-size="18" fill="{SOFT}">I build software and AI systems, and teach computer science free on YouTube.</text>
     </g>
+
+    <circle cx="990" cy="245" r="200" fill="url(#halo)"/>
+    <g class="spin">
+      <circle cx="990" cy="245" r="190" fill="none" stroke="{ACCENT}" stroke-opacity=".28" stroke-dasharray="2 6"/>
+      <circle cx="990" cy="55" r="4" fill="{ACCENT2}"/>
+    </g>
+    <circle cx="990" cy="245" r="158" fill="none" stroke="{ACCENT}" stroke-opacity=".18"/>
+    {orbit_labels}
+    <path d="{ARCH}" transform="translate(12 12)" fill="none" stroke="{ACCENT}" stroke-opacity=".45"/>
     <g clip-path="url(#photo)">
-      <image href="data:image/webp;base64,{photo}" x="700" y="30" width="460" height="460" preserveAspectRatio="xMidYMid slice"/>
-      <rect x="700" y="30" width="460" height="460" fill="url(#fade)"/>
+      <image href="data:image/webp;base64,{photo}" x="665" y="5" width="520" height="520"/>
+      <rect x="865" y="70" width="250" height="330" fill="url(#fade)"/>
     </g>
-    <rect x="700.5" y="30.5" width="459" height="459" rx="22" fill="none" stroke="{ACCENT}" stroke-opacity=".35"/>
-    <g transform="translate(724 440)">
-      <rect width="232" height="34" rx="17" fill="{BG0}" fill-opacity=".78" stroke="{LINE}"/>
-      <circle class="live" cx="20" cy="17" r="5" fill="{RED}"/>
-      <text class="mono" x="34" y="22" font-size="13" fill="{FG}">youtube.com/@StartPracticing</text>
-    </g>"""
+    <path d="{ARCH}" fill="none" stroke="{ACCENT2}" stroke-opacity=".7" stroke-width="1.5"/>
+    <g transform="translate(874 418)">
+      <rect width="232" height="32" rx="16" fill="{BG0}" fill-opacity=".7" stroke="{LINE}"/>
+      <circle class="live" cx="18" cy="16" r="4.5" fill="{RED}"/>
+      <text class="mono" x="32" y="21" font-size="12.5" fill="{FG}">youtube.com/@StartPracticing</text>
+    </g>
+
+    <line x1="40" y1="468" x2="1160" y2="468" stroke="{LINE}"/>
+    <text class="mono" x="62" y="498" font-size="12" letter-spacing="2.2" fill="{SOFT}">{e(SUBSCRIBERS)} SUBSCRIBERS  ·  370+ FREE LESSONS  ·  BENGALURU</text>
+    <text class="mono" x="1140" y="498" text-anchor="end" font-size="12" letter-spacing="2.2" fill="{ACCENT}">TEDxKARE 2026  ·  IELEKTRON  ·  EX-TCS</text>"""
     svg("hero.svg", 1200, 520,
         "Arfin Parween: software and AI engineer in Bengaluru. Teaches computer science free on the YouTube channel Start Practicing "
         f"({SUBSCRIBERS} subscribers). TEDx speaker. Photo with the YouTube Silver Play Button behind her.",

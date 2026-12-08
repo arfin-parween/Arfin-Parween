@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="If you can&#x27;t explain it simply, you don&#x27;t understand it well enough. Arfin: learn it, build it, explain it.">
   <title>If you can&#x27;t explain it simply, you don&#x27;t understand it well enough. Arfin: learn it, build it, explain it.</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120D18"/><stop offset="1" stop-color="#0B080F"/></linearGradient>
-    <radialGradient id="glow" cx="85%" cy="20%" r="60%"><stop offset="0" stop-color="#5B43A3" stop-opacity=".45"/><stop offset="1" stop-color="#5B43A3" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#B79AFF" stroke-opacity=".06"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A1034"/><stop offset="1" stop-color="#14081B"/></linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="70%"><stop offset="0" stop-color="#8E2C85" stop-opacity=".7"/><stop offset="1" stop-color="#8E2C85" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#E39BDF" stroke-opacity=".06"/></pattern>
     <clipPath id="frame"><rect width="1200" height="220" rx="18"/></clipPath>
-    <linearGradient id="sig" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#F6F2FA"/><stop offset="1" stop-color="#B79AFF"/></linearGradient>
+    <linearGradient id="sig" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#FBF2F8"/><stop offset="1" stop-color="#E39BDF"/></linearGradient>
   </defs>
   <style>
     .serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -27,7 +27,7 @@
     <rect width="1200" height="220" fill="url(#grid)" opacity=".6"/>
     <g class="in"><text class="serif" x="600" y="98" text-anchor="middle" font-size="40" font-style="italic" font-weight="300" fill="url(#sig)">If you can't explain it simply,</text></g>
     <g class="in d1"><text class="serif" x="600" y="146" text-anchor="middle" font-size="40" font-style="italic" font-weight="300" fill="url(#sig)">you don't understand it well enough.</text></g>
-    <g class="in d3"><text class="mono" x="600" y="190" text-anchor="middle" font-size="12.5" letter-spacing="3" fill="#B5A9C2">ARFIN  ·  LEARN IT  ·  BUILD IT  ·  EXPLAIN IT</text></g>
+    <g class="in d3"><text class="mono" x="600" y="190" text-anchor="middle" font-size="12.5" letter-spacing="3" fill="#CDB2CC">ARFIN  ·  LEARN IT  ·  BUILD IT  ·  EXPLAIN IT</text></g>
   </g>
-  <rect x=".5" y=".5" width="1199" height="219" rx="18" fill="none" stroke="#30283A"/>
+  <rect x=".5" y=".5" width="1199" height="219" rx="18" fill="none" stroke="#4A2552"/>
 </svg>

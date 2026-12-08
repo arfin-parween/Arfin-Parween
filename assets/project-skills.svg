@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="30 Days of Claude Skills: one Claude skill a day. tests-that-bite, bill-shock, penny-drift, migration-rehearsal and works-in-my-timezone. penny-drift took 8,188 of 10,000 wrong orders to 0; bill-shock cut a $725 day to $152; works-in-my-timezone took 10 failing time-zone runs to 0.">
   <title>30 Days of Claude Skills: one Claude skill a day. tests-that-bite, bill-shock, penny-drift, migration-rehearsal and works-in-my-timezone. penny-drift took 8,188 of 10,000 wrong orders to 0; bill-shock cut a $725 day to $152; works-in-my-timezone took 10 failing time-zone runs to 0.</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120D18"/><stop offset="1" stop-color="#0B080F"/></linearGradient>
-    <radialGradient id="glow" cx="85%" cy="20%" r="60%"><stop offset="0" stop-color="#5B43A3" stop-opacity=".45"/><stop offset="1" stop-color="#5B43A3" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#B79AFF" stroke-opacity=".06"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A1034"/><stop offset="1" stop-color="#14081B"/></linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="70%"><stop offset="0" stop-color="#8E2C85" stop-opacity=".7"/><stop offset="1" stop-color="#8E2C85" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#E39BDF" stroke-opacity=".06"/></pattern>
     <clipPath id="frame"><rect width="1200" height="380" rx="18"/></clipPath>
     
   </defs>
@@ -26,48 +26,48 @@
 
     <rect x="720" width="480" height="380" fill="url(#grid)"/>
     <g class="in d1">
-      <text class="mono" x="56" y="62" font-size="12.5" letter-spacing="2.6" fill="#B79AFF">02 · AI TOOLING · DEC 2026</text>
-      <text class="serif" x="54" y="124" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#F6F2FA">30 Days of Claude Skills</text>
-      <text class="sans" x="56" y="164" font-size="17.5" fill="#B5A9C2">One new Claude skill a day, each fixing one thing AI gets wrong.</text>
-      <text class="mono" x="56" y="198" font-size="13" fill="#D9CCFF"><tspan fill="#B79AFF">BUILT ›</tspan> every skill ships a runnable script + a before/after demo</text>
-      <line class="draw" x1="56" y1="224" x2="680" y2="224" stroke="#B79AFF" stroke-opacity=".3"/>
-      <g transform="translate(56 266)"><text class="serif" font-size="32" font-weight="300" fill="#F6F2FA">8,188 → 0</text><text class="sans" y="26" font-size="15" fill="#B5A9C2">wrong orders</text></g><g transform="translate(271 266)"><text class="serif" font-size="32" font-weight="300" fill="#F6F2FA">$725 → $152</text><text class="sans" y="26" font-size="15" fill="#B5A9C2">daily AI bill</text></g><g transform="translate(486 266)"><text class="serif" font-size="32" font-weight="300" fill="#F6F2FA">10 → 0</text><text class="sans" y="26" font-size="15" fill="#B5A9C2">time-zone fails</text></g>
+      <text class="mono" x="56" y="62" font-size="12.5" letter-spacing="2.6" fill="#E39BDF">02 · AI TOOLING · DEC 2026</text>
+      <text class="serif" x="54" y="124" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#FBF2F8">30 Days of Claude Skills</text>
+      <text class="sans" x="56" y="164" font-size="17.5" fill="#CDB2CC">One new Claude skill a day, each fixing one thing AI gets wrong.</text>
+      <text class="mono" x="56" y="198" font-size="13" fill="#F6D3F0"><tspan fill="#E39BDF">BUILT ›</tspan> every skill ships a runnable script + a before/after demo</text>
+      <line class="draw" x1="56" y1="224" x2="680" y2="224" stroke="#E39BDF" stroke-opacity=".3"/>
+      <g transform="translate(56 266)"><text class="serif" font-size="32" font-weight="300" fill="#FBF2F8">8,188 → 0</text><text class="sans" y="26" font-size="15" fill="#CDB2CC">wrong orders</text></g><g transform="translate(271 266)"><text class="serif" font-size="32" font-weight="300" fill="#FBF2F8">$725 → $152</text><text class="sans" y="26" font-size="15" fill="#CDB2CC">daily AI bill</text></g><g transform="translate(486 266)"><text class="serif" font-size="32" font-weight="300" fill="#FBF2F8">10 → 0</text><text class="sans" y="26" font-size="15" fill="#CDB2CC">time-zone fails</text></g>
     </g>
-    <g class="chip" style="animation-delay:1.00s"><rect x="56" y="322" width="73" height="28" rx="14" fill="#1C1722" stroke="#B79AFF" stroke-opacity=".35"/><text class="mono" x="92.5" y="340.5" text-anchor="middle" font-size="12.5" fill="#D9CCFF">Python</text></g>
-<g class="chip" style="animation-delay:1.10s"><rect x="137" y="322" width="111" height="28" rx="14" fill="#1C1722" stroke="#B79AFF" stroke-opacity=".35"/><text class="mono" x="192.5" y="340.5" text-anchor="middle" font-size="12.5" fill="#D9CCFF">Claude Code</text></g>
-<g class="chip" style="animation-delay:1.20s"><rect x="256" y="322" width="73" height="28" rx="14" fill="#1C1722" stroke="#B79AFF" stroke-opacity=".35"/><text class="mono" x="292.5" y="340.5" text-anchor="middle" font-size="12.5" fill="#D9CCFF">Skills</text></g>
-<g class="chip" style="animation-delay:1.30s"><rect x="337" y="322" width="81" height="28" rx="14" fill="#1C1722" stroke="#B79AFF" stroke-opacity=".35"/><text class="mono" x="377.5" y="340.5" text-anchor="middle" font-size="12.5" fill="#D9CCFF">Testing</text></g>
-    <rect x="770" y="58" width="50" height="42" rx="8" fill="#B79AFF" stroke="#30283A"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></rect><text class="mono" x="795" y="84" text-anchor="middle" font-size="12" fill="#190D33">1</text>
-<rect x="832" y="58" width="50" height="42" rx="8" fill="#B79AFF" stroke="#30283A"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.2s" repeatCount="indefinite"/></rect><text class="mono" x="857" y="84" text-anchor="middle" font-size="12" fill="#190D33">2</text>
-<rect x="894" y="58" width="50" height="42" rx="8" fill="#B79AFF" stroke="#30283A"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></rect><text class="mono" x="919" y="84" text-anchor="middle" font-size="12" fill="#190D33">3</text>
-<rect x="956" y="58" width="50" height="42" rx="8" fill="#B79AFF" stroke="#30283A"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></rect><text class="mono" x="981" y="84" text-anchor="middle" font-size="12" fill="#190D33">4</text>
-<rect x="1018" y="58" width="50" height="42" rx="8" fill="#B79AFF" stroke="#30283A"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></rect><text class="mono" x="1043" y="84" text-anchor="middle" font-size="12" fill="#190D33">5</text>
-<rect x="1080" y="58" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="1105" y="84" text-anchor="middle" font-size="12" fill="#B5A9C2">6</text>
-<rect x="770" y="112" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="795" y="138" text-anchor="middle" font-size="12" fill="#B5A9C2">7</text>
-<rect x="832" y="112" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="857" y="138" text-anchor="middle" font-size="12" fill="#B5A9C2">8</text>
-<rect x="894" y="112" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="919" y="138" text-anchor="middle" font-size="12" fill="#B5A9C2">9</text>
-<rect x="956" y="112" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="981" y="138" text-anchor="middle" font-size="12" fill="#B5A9C2">10</text>
-<rect x="1018" y="112" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="1043" y="138" text-anchor="middle" font-size="12" fill="#B5A9C2">11</text>
-<rect x="1080" y="112" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="1105" y="138" text-anchor="middle" font-size="12" fill="#B5A9C2">12</text>
-<rect x="770" y="166" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="795" y="192" text-anchor="middle" font-size="12" fill="#B5A9C2">13</text>
-<rect x="832" y="166" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="857" y="192" text-anchor="middle" font-size="12" fill="#B5A9C2">14</text>
-<rect x="894" y="166" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="919" y="192" text-anchor="middle" font-size="12" fill="#B5A9C2">15</text>
-<rect x="956" y="166" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="981" y="192" text-anchor="middle" font-size="12" fill="#B5A9C2">16</text>
-<rect x="1018" y="166" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="1043" y="192" text-anchor="middle" font-size="12" fill="#B5A9C2">17</text>
-<rect x="1080" y="166" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="1105" y="192" text-anchor="middle" font-size="12" fill="#B5A9C2">18</text>
-<rect x="770" y="220" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="795" y="246" text-anchor="middle" font-size="12" fill="#B5A9C2">19</text>
-<rect x="832" y="220" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="857" y="246" text-anchor="middle" font-size="12" fill="#B5A9C2">20</text>
-<rect x="894" y="220" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="919" y="246" text-anchor="middle" font-size="12" fill="#B5A9C2">21</text>
-<rect x="956" y="220" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="981" y="246" text-anchor="middle" font-size="12" fill="#B5A9C2">22</text>
-<rect x="1018" y="220" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="1043" y="246" text-anchor="middle" font-size="12" fill="#B5A9C2">23</text>
-<rect x="1080" y="220" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="1105" y="246" text-anchor="middle" font-size="12" fill="#B5A9C2">24</text>
-<rect x="770" y="274" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="795" y="300" text-anchor="middle" font-size="12" fill="#B5A9C2">25</text>
-<rect x="832" y="274" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="857" y="300" text-anchor="middle" font-size="12" fill="#B5A9C2">26</text>
-<rect x="894" y="274" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="919" y="300" text-anchor="middle" font-size="12" fill="#B5A9C2">27</text>
-<rect x="956" y="274" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="981" y="300" text-anchor="middle" font-size="12" fill="#B5A9C2">28</text>
-<rect x="1018" y="274" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="1043" y="300" text-anchor="middle" font-size="12" fill="#B5A9C2">29</text>
-<rect x="1080" y="274" width="50" height="42" rx="8" fill="#1C1722" stroke="#30283A"></rect><text class="mono" x="1105" y="300" text-anchor="middle" font-size="12" fill="#B5A9C2">30</text>
-<text class="mono" x="770" y="346" font-size="12" letter-spacing="2" fill="#B5A9C2">DAY 5 OF 30 SHIPPED</text>
+    <g class="chip" style="animation-delay:1.00s"><rect x="56" y="322" width="73" height="28" rx="14" fill="#2C1538" stroke="#E39BDF" stroke-opacity=".35"/><text class="mono" x="92.5" y="340.5" text-anchor="middle" font-size="12.5" fill="#F6D3F0">Python</text></g>
+<g class="chip" style="animation-delay:1.10s"><rect x="137" y="322" width="111" height="28" rx="14" fill="#2C1538" stroke="#E39BDF" stroke-opacity=".35"/><text class="mono" x="192.5" y="340.5" text-anchor="middle" font-size="12.5" fill="#F6D3F0">Claude Code</text></g>
+<g class="chip" style="animation-delay:1.20s"><rect x="256" y="322" width="73" height="28" rx="14" fill="#2C1538" stroke="#E39BDF" stroke-opacity=".35"/><text class="mono" x="292.5" y="340.5" text-anchor="middle" font-size="12.5" fill="#F6D3F0">Skills</text></g>
+<g class="chip" style="animation-delay:1.30s"><rect x="337" y="322" width="81" height="28" rx="14" fill="#2C1538" stroke="#E39BDF" stroke-opacity=".35"/><text class="mono" x="377.5" y="340.5" text-anchor="middle" font-size="12.5" fill="#F6D3F0">Testing</text></g>
+    <rect x="770" y="58" width="50" height="42" rx="8" fill="#E39BDF" stroke="#4A2552"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></rect><text class="mono" x="795" y="84" text-anchor="middle" font-size="12" fill="#190D33">1</text>
+<rect x="832" y="58" width="50" height="42" rx="8" fill="#E39BDF" stroke="#4A2552"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.2s" repeatCount="indefinite"/></rect><text class="mono" x="857" y="84" text-anchor="middle" font-size="12" fill="#190D33">2</text>
+<rect x="894" y="58" width="50" height="42" rx="8" fill="#E39BDF" stroke="#4A2552"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></rect><text class="mono" x="919" y="84" text-anchor="middle" font-size="12" fill="#190D33">3</text>
+<rect x="956" y="58" width="50" height="42" rx="8" fill="#E39BDF" stroke="#4A2552"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></rect><text class="mono" x="981" y="84" text-anchor="middle" font-size="12" fill="#190D33">4</text>
+<rect x="1018" y="58" width="50" height="42" rx="8" fill="#E39BDF" stroke="#4A2552"><animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></rect><text class="mono" x="1043" y="84" text-anchor="middle" font-size="12" fill="#190D33">5</text>
+<rect x="1080" y="58" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="1105" y="84" text-anchor="middle" font-size="12" fill="#CDB2CC">6</text>
+<rect x="770" y="112" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="795" y="138" text-anchor="middle" font-size="12" fill="#CDB2CC">7</text>
+<rect x="832" y="112" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="857" y="138" text-anchor="middle" font-size="12" fill="#CDB2CC">8</text>
+<rect x="894" y="112" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="919" y="138" text-anchor="middle" font-size="12" fill="#CDB2CC">9</text>
+<rect x="956" y="112" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="981" y="138" text-anchor="middle" font-size="12" fill="#CDB2CC">10</text>
+<rect x="1018" y="112" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="1043" y="138" text-anchor="middle" font-size="12" fill="#CDB2CC">11</text>
+<rect x="1080" y="112" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="1105" y="138" text-anchor="middle" font-size="12" fill="#CDB2CC">12</text>
+<rect x="770" y="166" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="795" y="192" text-anchor="middle" font-size="12" fill="#CDB2CC">13</text>
+<rect x="832" y="166" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="857" y="192" text-anchor="middle" font-size="12" fill="#CDB2CC">14</text>
+<rect x="894" y="166" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="919" y="192" text-anchor="middle" font-size="12" fill="#CDB2CC">15</text>
+<rect x="956" y="166" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="981" y="192" text-anchor="middle" font-size="12" fill="#CDB2CC">16</text>
+<rect x="1018" y="166" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="1043" y="192" text-anchor="middle" font-size="12" fill="#CDB2CC">17</text>
+<rect x="1080" y="166" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="1105" y="192" text-anchor="middle" font-size="12" fill="#CDB2CC">18</text>
+<rect x="770" y="220" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="795" y="246" text-anchor="middle" font-size="12" fill="#CDB2CC">19</text>
+<rect x="832" y="220" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="857" y="246" text-anchor="middle" font-size="12" fill="#CDB2CC">20</text>
+<rect x="894" y="220" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="919" y="246" text-anchor="middle" font-size="12" fill="#CDB2CC">21</text>
+<rect x="956" y="220" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="981" y="246" text-anchor="middle" font-size="12" fill="#CDB2CC">22</text>
+<rect x="1018" y="220" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="1043" y="246" text-anchor="middle" font-size="12" fill="#CDB2CC">23</text>
+<rect x="1080" y="220" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="1105" y="246" text-anchor="middle" font-size="12" fill="#CDB2CC">24</text>
+<rect x="770" y="274" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="795" y="300" text-anchor="middle" font-size="12" fill="#CDB2CC">25</text>
+<rect x="832" y="274" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="857" y="300" text-anchor="middle" font-size="12" fill="#CDB2CC">26</text>
+<rect x="894" y="274" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="919" y="300" text-anchor="middle" font-size="12" fill="#CDB2CC">27</text>
+<rect x="956" y="274" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="981" y="300" text-anchor="middle" font-size="12" fill="#CDB2CC">28</text>
+<rect x="1018" y="274" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="1043" y="300" text-anchor="middle" font-size="12" fill="#CDB2CC">29</text>
+<rect x="1080" y="274" width="50" height="42" rx="8" fill="#2C1538" stroke="#4A2552"></rect><text class="mono" x="1105" y="300" text-anchor="middle" font-size="12" fill="#CDB2CC">30</text>
+<text class="mono" x="770" y="346" font-size="12" letter-spacing="2" fill="#CDB2CC">DAY 5 OF 30 SHIPPED</text>
   </g>
-  <rect x=".5" y=".5" width="1199" height="379" rx="18" fill="none" stroke="#30283A"/>
+  <rect x=".5" y=".5" width="1199" height="379" rx="18" fill="none" stroke="#4A2552"/>
 </svg>
