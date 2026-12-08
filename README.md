@@ -1,5 +1,5 @@
 <a href="https://arfin-parween.github.io/">
-  <img src="assets/hero.svg" width="100%" alt="Arfin Parween: software and AI engineer in Bengaluru, YouTuber with 300K+ subscribers on Start Practicing, TEDx speaker.">
+  <img src="assets/hero-v2.svg" width="100%" alt="Arfin Parween: software and AI engineer in Bengaluru, YouTuber with 300K+ subscribers on Start Practicing, TEDx speaker.">
 </a>
 
 <p align="center">

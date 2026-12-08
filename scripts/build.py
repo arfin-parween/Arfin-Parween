@@ -153,7 +153,7 @@ def hero():
     <path d="M1092 392 H1116 V370" fill="none" stroke="{GOLD}" stroke-opacity=".6"/>
     <path d="{ARCH}" fill="url(#mat)"/>
     <g clip-path="url(#photo)">
-      <image href="data:image/webp;base64,{photo}" x="752" y="58" width="380" height="380"/>
+      <image href="data:image/webp;base64,{photo}" x="802" y="108" width="300" height="300"/>
       <rect x="909" y="122" width="162" height="228" fill="url(#tint)" style="mix-blend-mode:multiply"/>
       <rect x="909" y="122" width="162" height="228" fill="url(#fade)"/>
     </g>
@@ -168,7 +168,7 @@ def hero():
     <line x1="40" y1="468" x2="1160" y2="468" stroke="{LINE}"/>
     <text class="mono" x="62" y="498" font-size="12" letter-spacing="2.2" fill="{SOFT}">{e(SUBSCRIBERS)} SUBSCRIBERS  ·  370+ FREE LESSONS  ·  BENGALURU</text>
     <text class="mono" x="1140" y="498" text-anchor="end" font-size="12" letter-spacing="2.2" fill="{ACCENT}">TEDxKARE 2026  ·  IELEKTRON  ·  EX-TCS</text>"""
-    svg("hero.svg", 1200, 520,
+    svg("hero-v2.svg", 1200, 520,
         "Arfin Parween: software and AI engineer in Bengaluru. Teaches computer science free on the YouTube channel Start Practicing "
         f"({SUBSCRIBERS} subscribers). TEDx speaker. Photo with the YouTube Silver Play Button behind her.",
         body, defs, css)
