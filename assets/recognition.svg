@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="300K+ YouTube subscribers with a Silver Play Button; TEDxKARE talk, October 2026; Topmate mentor rated 4.6 out of 5 from 26 reviews; SQL 50 LeetCode repo with 72 stars. Also a Microsoft Reactor speaker, Medium writer and OpenSearch MCP contributor.">
+  <title>300K+ YouTube subscribers with a Silver Play Button; TEDxKARE talk, October 2026; Topmate mentor rated 4.6 out of 5 from 26 reviews; SQL 50 LeetCode repo with 72 stars. Also a Microsoft Reactor speaker, Medium writer and OpenSearch MCP contributor.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120D18"/><stop offset="1" stop-color="#0B080F"/></linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="60%"><stop offset="0" stop-color="#5B43A3" stop-opacity=".45"/><stop offset="1" stop-color="#5B43A3" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#B79AFF" stroke-opacity=".06"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath>
+    
+  </defs>
+  <style>
+    .serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .in { animation: in 1.1s cubic-bezier(.16,1,.3,1) both; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .55s; } .d4 { animation-delay: .75s; }
+    .chip { animation: chip .7s cubic-bezier(.34,1.56,.64,1) both; }
+    .draw { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 1.8s cubic-bezier(.65,0,.35,1) .4s forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes chip { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .in, .chip { animation: none; } .draw { animation: none; stroke-dashoffset: 0; } }
+</style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+<g class="in" style="animation-delay:0.10s">
+      <rect x="40" y="40" width="268" height="190" rx="16" fill="#141018" stroke="#30283A"/>
+      <circle cx="68" cy="70" r="5" fill="#FF5A52"/>
+      <text class="serif" x="64" y="146" font-size="54" font-weight="300" letter-spacing="-1.5" fill="#F6F2FA">300K+</text>
+      <text class="sans" x="66" y="186" font-size="17" fill="#F6F2FA">YouTube subscribers</text>
+      <text class="sans" x="66" y="210" font-size="15" fill="#B5A9C2">Silver Play Button</text>
+    </g>
+<g class="in" style="animation-delay:0.25s">
+      <rect x="324" y="40" width="268" height="190" rx="16" fill="#141018" stroke="#30283A"/>
+      <circle cx="352" cy="70" r="5" fill="#B79AFF"/>
+      <text class="serif" x="348" y="146" font-size="54" font-weight="300" letter-spacing="-1.5" fill="#F6F2FA">TEDx</text>
+      <text class="sans" x="350" y="186" font-size="17" fill="#F6F2FA">TEDxKARE talk</text>
+      <text class="sans" x="350" y="210" font-size="15" fill="#B5A9C2">Krishnankoil, Oct 2026</text>
+    </g>
+<g class="in" style="animation-delay:0.40s">
+      <rect x="608" y="40" width="268" height="190" rx="16" fill="#141018" stroke="#30283A"/>
+      <circle cx="636" cy="70" r="5" fill="#B79AFF"/>
+      <text class="serif" x="632" y="146" font-size="54" font-weight="300" letter-spacing="-1.5" fill="#F6F2FA">4.6/5</text>
+      <text class="sans" x="634" y="186" font-size="17" fill="#F6F2FA">Topmate mentor rating</text>
+      <text class="sans" x="634" y="210" font-size="15" fill="#B5A9C2">26 reviews</text>
+    </g>
+<g class="in" style="animation-delay:0.55s">
+      <rect x="892" y="40" width="268" height="190" rx="16" fill="#141018" stroke="#30283A"/>
+      <circle cx="920" cy="70" r="5" fill="#B79AFF"/>
+      <text class="serif" x="916" y="146" font-size="54" font-weight="300" letter-spacing="-1.5" fill="#F6F2FA">72★</text>
+      <text class="sans" x="918" y="186" font-size="17" fill="#F6F2FA">SQL 50 LeetCode repo</text>
+      <text class="sans" x="918" y="210" font-size="15" fill="#B5A9C2">with video solutions</text>
+    </g>
+    <g class="in d4"><text class="sans" x="42" y="272" font-size="16" fill="#B5A9C2">Also: speaker at a Microsoft Reactor women-in-tech event  ·  writer on Medium  ·  open-source contributor to OpenSearch MCP</text></g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="#30283A"/>
+</svg>

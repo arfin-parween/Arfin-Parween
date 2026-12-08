@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="About: Software engineer at Ielektron Technologies working on Gen-7 self-driving software for a Mercedes-Benz client on NVIDIA. Previously two years at TCS on data platforms for Nielsen Media and Disney+ Hotstar. Runs the Start Practicing YouTube channel. TEDxKARE and Microsoft Reactor speaker. Topmate mentor rated 4.6 out of 5. B.Tech CSE, 2021.">
+  <title>About: Software engineer at Ielektron Technologies working on Gen-7 self-driving software for a Mercedes-Benz client on NVIDIA. Previously two years at TCS on data platforms for Nielsen Media and Disney+ Hotstar. Runs the Start Practicing YouTube channel. TEDxKARE and Microsoft Reactor speaker. Topmate mentor rated 4.6 out of 5. B.Tech CSE, 2021.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120D18"/><stop offset="1" stop-color="#0B080F"/></linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="60%"><stop offset="0" stop-color="#5B43A3" stop-opacity=".45"/><stop offset="1" stop-color="#5B43A3" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#B79AFF" stroke-opacity=".06"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="400" rx="18"/></clipPath>
+    
+  </defs>
+  <style>
+    .serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .in { animation: in 1.1s cubic-bezier(.16,1,.3,1) both; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .55s; } .d4 { animation-delay: .75s; }
+    .chip { animation: chip .7s cubic-bezier(.34,1.56,.64,1) both; }
+    .draw { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 1.8s cubic-bezier(.65,0,.35,1) .4s forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes chip { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .in, .chip { animation: none; } .draw { animation: none; stroke-dashoffset: 0; } }
+</style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#glow)"/>
+
+    <rect x="740" width="460" height="400" fill="url(#grid)"/>
+    <line x1="740" y1="40" x2="740" y2="360" stroke="#30283A"/>
+    <g class="in"><text class="mono" x="56" y="54" font-size="12" letter-spacing="2.6" fill="#B79AFF">README.md</text></g>
+    <g class="in d1"><text class="sans" x="56" y="88" font-size="18.5" fill="#F6F2FA">I&#x27;m Arfin, a software engineer in Bengaluru. At Ielektron</text>
+<text class="sans" x="56" y="117" font-size="18.5" fill="#F6F2FA">Technologies I work on Gen-7 self-driving software for a</text>
+<text class="sans" x="56" y="146" font-size="18.5" fill="#F6F2FA">Mercedes-Benz client, built on the NVIDIA stack. Before that I</text>
+<text class="sans" x="56" y="175" font-size="18.5" fill="#F6F2FA">spent two years at TCS on data platforms for Nielsen Media</text>
+<text class="sans" x="56" y="204" font-size="18.5" fill="#F6F2FA">and Disney+ Hotstar.</text>
+<text class="sans" x="56" y="262" font-size="18.5" fill="#B5A9C2">Outside work I run Start Practicing, a YouTube channel where</text>
+<text class="sans" x="56" y="291" font-size="18.5" fill="#B5A9C2">I teach B.Tech computer science step by step, for free.</text>
+<text class="sans" x="56" y="320" font-size="18.5" fill="#B5A9C2">Lately I build AI tools: agents, LLM apps and Claude skills.</text></g>
+    <g class="in"><text class="mono" x="780" y="54" font-size="12" letter-spacing="2.6" fill="#B5A9C2">QUICK FACTS</text></g>
+    <g class="in" style="animation-delay:0.30s"><text class="mono" x="780" y="94" font-size="12" letter-spacing="2" fill="#B79AFF">NOW</text><text class="sans" x="780" y="116" font-size="17" fill="#F6F2FA">Software Engineer, Ielektron</text></g>
+<g class="in" style="animation-delay:0.40s"><text class="mono" x="780" y="140" font-size="12" letter-spacing="2" fill="#B79AFF">BEFORE</text><text class="sans" x="780" y="162" font-size="17" fill="#F6F2FA">Data engineering at TCS</text></g>
+<g class="in" style="animation-delay:0.50s"><text class="mono" x="780" y="186" font-size="12" letter-spacing="2" fill="#B79AFF">TEACHING</text><text class="sans" x="780" y="208" font-size="17" fill="#F6F2FA">Start Practicing, 300K+ subs</text></g>
+<g class="in" style="animation-delay:0.60s"><text class="mono" x="780" y="232" font-size="12" letter-spacing="2" fill="#B79AFF">SPEAKING</text><text class="sans" x="780" y="254" font-size="17" fill="#F6F2FA">TEDxKARE · Microsoft Reactor</text></g>
+<g class="in" style="animation-delay:0.70s"><text class="mono" x="780" y="278" font-size="12" letter-spacing="2" fill="#B79AFF">MENTORING</text><text class="sans" x="780" y="300" font-size="17" fill="#F6F2FA">Topmate, 4.6/5 from 26 reviews</text></g>
+<g class="in" style="animation-delay:0.80s"><text class="mono" x="780" y="324" font-size="12" letter-spacing="2" fill="#B79AFF">STUDIED</text><text class="sans" x="780" y="346" font-size="17" fill="#F6F2FA">B.Tech CSE, MAKAUT 2021</text></g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="399" rx="18" fill="none" stroke="#30283A"/>
+</svg>

@@ -1,51 +1,80 @@
-<!-- Animated Typing Intro -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B%2C+I'm+Arfin+Parween!;Data+Engineer+%7C+Content+Creator+%7C+Tech+Educator">
-</p>
-
-<img align="right" alt="Coding GIF" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-### 👩‍💻 About Me
-- 👨‍💻 I’m a **Data Engineer** and **Content Creator** from India
-- 🎥 I run the YouTube channel **[Start Practicing](https://www.youtube.com/@StartPracticing)** with 200k+ learners
-- 🛠️ Tech topics I explore: `Big Data`, `Airflow`, `Spark`, `Scala`, `AWS`, `Data Pipelines`
-- 📚 I simplify complex concepts like `Java`, `DSA`, and `DBMS` for all levels
-- 📩 Reach out: **wbstartpracticing@gmail.com**
-
----
-
-### 🌐 Connect with Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/arfin-parween/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@StartPracticing" target="_blank"><img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="https://instagram.com/i._am._arfin" target="_blank"><img src="https://img.shields.io/badge/Instagram-pink?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://twitter.com/StartPracticing" target="_blank"><img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-</p>
-
----
-
-### 🧰 Languages & Tools
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" width="40" height="40" alt="Scala"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Apache_Spark_logo.svg" width="40" height="40" alt="Apache Spark"/>
-  <img src="https://airflow.apache.org/docs/apache-airflow/stable/_images/pin_large.png" width="40" height="40" alt="Airflow"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width="40" height="40" alt="AWS"/>
-  <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" width="40" height="40" alt="Hadoop"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40" alt="PostgreSQL"/>
-</p>
-
----
-
-### 💬 Fun Fact
-> _“If you can’t explain it simply, you don’t understand it well enough.”_  
-> That’s why I break down complex data engineering topics into **YouTube tutorials for everyone**.
-
----
+<a href="https://arfin-parween.github.io/">
+  <img src="assets/hero.svg" width="100%" alt="Arfin Parween: software and AI engineer in Bengaluru, YouTuber with 300K+ subscribers on Start Practicing, TEDx speaker.">
+</a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arfin-parween&label=Profile+Views&color=blue&style=flat-square" alt="Profile View Count" />
+  <a href="https://www.youtube.com/@StartPracticing"><img src="https://img.shields.io/badge/YouTube-Start_Practicing-5B43A3?style=for-the-badge&labelColor=0B080F&logo=youtube&logoColor=FF5A52" alt="YouTube channel Start Practicing"></a>
+  <a href="https://arfin-parween.github.io/"><img src="https://img.shields.io/badge/Website-arfin--parween.github.io-5B43A3?style=for-the-badge&labelColor=0B080F&logo=githubpages&logoColor=F6F2FA" alt="Personal website"></a>
+  <a href="https://www.linkedin.com/in/arfin-parween/"><img src="https://img.shields.io/badge/LinkedIn-arfin--parween-5B43A3?style=for-the-badge&labelColor=0B080F&logo=linkedin&logoColor=F6F2FA" alt="LinkedIn profile"></a>
+  <a href="https://topmate.io/arfinparween"><img src="https://img.shields.io/badge/Mentoring-Topmate-5B43A3?style=for-the-badge&labelColor=0B080F&logo=googlemeet&logoColor=F6F2FA" alt="Book a mentoring session on Topmate"></a>
 </p>
+
+<img src="assets/title-01.svg" width="100%" alt="01 About: Hello, I'm Arfin.">
+<img src="assets/about.svg" width="100%" alt="Software engineer at Ielektron Technologies on Gen-7 self-driving software for a Mercedes-Benz client, built on NVIDIA. Previously two years at TCS on data platforms for Nielsen Media and Disney+ Hotstar. Runs Start Practicing on YouTube. TEDxKARE and Microsoft Reactor speaker. Topmate mentor rated 4.6 out of 5.">
+
+<img src="assets/title-02.svg" width="100%" alt="02 Recognition: On the record.">
+<img src="assets/recognition.svg" width="100%" alt="300K+ YouTube subscribers with a Silver Play Button; TEDxKARE talk, October 2026; Topmate mentor rated 4.6 out of 5 from 26 reviews; SQL 50 LeetCode repo with 72 stars.">
+
+<p align="center">
+  <a href="https://www.ted.com/tedx/events/68505"><img src="https://img.shields.io/badge/TEDx-TEDxKARE_2026-2E1F55?style=for-the-badge&labelColor=0B080F&logo=ted&logoColor=FF5A52" alt="TEDxKARE event page"></a>
+  <a href="https://medium.com/@arfinparween"><img src="https://img.shields.io/badge/Medium-Articles-2E1F55?style=for-the-badge&labelColor=0B080F&logo=medium&logoColor=F6F2FA" alt="Articles on Medium"></a>
+</p>
+
+<img src="assets/title-03.svg" width="100%" alt="03 Teaching: Hard subjects, made simple.">
+<a href="https://www.youtube.com/@StartPracticing/playlists"><img src="assets/teaching.svg" width="100%" alt="Start Practicing playlists by lesson count: Operation Research 90, Data Structures and Algorithms 69, Numerical Methods 68, LeetCode Top SQL 50, Operating Systems 33, Probability 25, Recurrence Relations 14, MS Excel 14, Time and Space Complexity 11."></a>
+
+<p align="center">
+  <a href="https://github.com/arfin-parween/SQL-50-Leetcode-"><img src="https://img.shields.io/badge/Repo-SQL_50_LeetCode-2E1F55?style=for-the-badge&labelColor=0B080F&logo=github&logoColor=F6F2FA" alt="SQL 50 LeetCode repository"></a>
+  <a href="https://github.com/arfin-parween/LLM-Notes"><img src="https://img.shields.io/badge/Repo-LLM_Notes-2E1F55?style=for-the-badge&labelColor=0B080F&logo=github&logoColor=F6F2FA" alt="LLM Notes repository"></a>
+  <a href="https://www.youtube.com/@StartPracticing/playlists"><img src="https://img.shields.io/badge/Watch-All_playlists-2E1F55?style=for-the-badge&labelColor=0B080F&logo=youtube&logoColor=FF5A52" alt="All Start Practicing playlists"></a>
+</p>
+
+<img src="assets/title-04.svg" width="100%" alt="04 Selected work: Things I've built.">
+
+<a href="https://github.com/arfin-parween/proactive-ai-companion"><img src="assets/project-companion.svg" width="100%" alt="Proactive AI Companion: a chat companion that messages you first, four check-ins a day, one follow-up after five minutes and then stops. FastAPI, SQLAlchemy, Llama 3.3, PWA push notifications."></a>
+<p align="center">
+  <a href="https://github.com/arfin-parween/proactive-ai-companion"><img src="https://img.shields.io/badge/Repository-proactive--ai--companion-2E1F55?style=for-the-badge&labelColor=0B080F&logo=github&logoColor=F6F2FA" alt="Proactive AI Companion repository"></a>
+</p>
+
+<a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="assets/project-skills.svg" width="100%" alt="30 Days of Claude Skills: one Claude skill a day, each with a runnable before-and-after demo."></a>
+<p align="center">
+  <a href="https://github.com/arfin-parween/tests-that-bite"><img src="https://img.shields.io/badge/Day_1-tests--that--bite-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 1: tests-that-bite"></a>
+  <a href="https://github.com/arfin-parween/bill-shock"><img src="https://img.shields.io/badge/Day_2-bill--shock-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 2: bill-shock"></a>
+  <a href="https://github.com/arfin-parween/penny-drift"><img src="https://img.shields.io/badge/Day_3-penny--drift-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 3: penny-drift"></a>
+  <a href="https://github.com/arfin-parween/migration-rehearsal"><img src="https://img.shields.io/badge/Day_4-migration--rehearsal-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 4: migration-rehearsal"></a>
+  <a href="https://github.com/arfin-parween/works-in-my-timezone"><img src="https://img.shields.io/badge/Day_5-works--in--my--timezone-2E1F55?style=flat-square&labelColor=0B080F" alt="Day 5: works-in-my-timezone"></a>
+  <a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="https://img.shields.io/badge/All_skills-30--days--of--claude--skills-5B43A3?style=flat-square&labelColor=0B080F&logo=github" alt="All 30 skills"></a>
+</p>
+
+<img src="assets/project-oss.svg" width="100%" alt="Open source: merged PR #357 to opensearch-mcp-server-py; PRs in review to simonw/llm and apache/airflow.">
+<p align="center">
+  <a href="https://github.com/opensearch-project/opensearch-mcp-server-py/pull/357"><img src="https://img.shields.io/badge/Merged-opensearch--mcp_%23357-5B43A3?style=flat-square&labelColor=0B080F&logo=github" alt="Merged PR to opensearch-mcp-server-py"></a>
+  <a href="https://github.com/simonw/llm/pull/2006"><img src="https://img.shields.io/badge/PR-simonw%2Fllm_%232006-2E1F55?style=flat-square&labelColor=0B080F&logo=github" alt="PR to simonw/llm"></a>
+  <a href="https://github.com/apache/airflow/pull/78101"><img src="https://img.shields.io/badge/PR-apache%2Fairflow_%2378101-2E1F55?style=flat-square&labelColor=0B080F&logo=github" alt="PR to apache/airflow"></a>
+</p>
+
+<img src="assets/title-05.svg" width="100%" alt="05 Experience: Where I've worked.">
+<img src="assets/experience.svg" width="100%" alt="Software Engineer at Ielektron Technologies since November 2024; mentor on Topmate since June 2024; Assistant System Engineer at TCS, October 2021 to October 2023; B.Tech in Computer Science, 2017 to 2021.">
+
+<img src="assets/title-06.svg" width="100%" alt="06 Toolkit: The tools I reach for.">
+<img src="assets/toolkit.svg" width="100%" alt="Languages: Python, Java, Scala, SQL. Data: Spark, PySpark, Airflow, Hadoop, PostgreSQL. AI: LLMs, fine-tuning, agents, Claude skills, Llama 3.3. Backend and cloud: FastAPI, SQLAlchemy, AWS, Linux, Git.">
+
+<img src="assets/title-07.svg" width="100%" alt="07 Commit log: A year of building.">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/arfin-parween/Arfin-Parween/output/snake.svg" width="100%" alt="Animated snake eating my GitHub contributions over the past year. Re-rendered daily.">
+</p>
+
+<img src="assets/title-08.svg" width="100%" alt="08 Connect: Let's make something worth explaining.">
+
+<p align="center">
+  <a href="mailto:wbstartpracticing@gmail.com"><img src="https://img.shields.io/badge/Email-wbstartpracticing@gmail.com-5B43A3?style=for-the-badge&labelColor=0B080F&logo=gmail&logoColor=F6F2FA" alt="Email wbstartpracticing@gmail.com"></a>
+  <a href="https://www.youtube.com/@StartPracticing"><img src="https://img.shields.io/badge/YouTube-@StartPracticing-5B43A3?style=for-the-badge&labelColor=0B080F&logo=youtube&logoColor=FF5A52" alt="YouTube"></a>
+  <a href="https://x.com/StartPracticing"><img src="https://img.shields.io/badge/X-@StartPracticing-5B43A3?style=for-the-badge&labelColor=0B080F&logo=x&logoColor=F6F2FA" alt="X profile"></a>
+  <a href="https://www.instagram.com/arfin_nezami/"><img src="https://img.shields.io/badge/Instagram-arfin__nezami-5B43A3?style=for-the-badge&labelColor=0B080F&logo=instagram&logoColor=F6F2FA" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/arfin-parween/"><img src="https://img.shields.io/badge/LinkedIn-arfin--parween-5B43A3?style=for-the-badge&labelColor=0B080F&logo=linkedin&logoColor=F6F2FA" alt="LinkedIn"></a>
+  <a href="https://topmate.io/arfinparween"><img src="https://img.shields.io/badge/Topmate-Book_a_call-5B43A3?style=for-the-badge&labelColor=0B080F&logo=googlemeet&logoColor=F6F2FA" alt="Topmate"></a>
+</p>
+
+<a href="https://arfin-parween.github.io/">
+  <img src="assets/footer.svg" width="100%" alt="If you can't explain it simply, you don't understand it well enough. Arfin: learn it, build it, explain it.">
+</a>
