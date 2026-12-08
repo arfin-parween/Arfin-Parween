@@ -90,7 +90,8 @@ def stat(x, y, big, small, size=36):
 
 
 # ---------------------------------------------------------------- HERO
-ARCH = "M865 400 V195 A125 125 0 0 1 1115 195 V400 Z"   # photo frame: 250 wide, rounded top
+ARCH = "M885 370 V205 A105 105 0 0 1 1095 205 V370 Z"   # photo frame: 210 wide, rounded top
+GOLD = "#E8BE8E"
 
 
 def hero():
@@ -105,17 +106,18 @@ def hero():
     <linearGradient id="rule2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{ACCENT}" stop-opacity="0"/><stop offset=".25" stop-color="{ACCENT2}"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/></linearGradient>
     <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".35"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></radialGradient>
     <radialGradient id="warm" cx="25%" cy="90%" r="60%"><stop offset="0" stop-color="{DEEP}" stop-opacity=".45"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/></radialGradient>
-    <clipPath id="photo"><path d="{ARCH}"/></clipPath>"""
+    <clipPath id="photo"><path d="{ARCH}"/></clipPath>
+    <linearGradient id="tint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0B4E2"/><stop offset=".55" stop-color="#E9A9D9" stop-opacity=".55"/><stop offset="1" stop-color="#C77BB8" stop-opacity=".3"/></linearGradient>"""
     css = """
     .live, .cursor { animation: live 1.1s steps(1) infinite; }
     @keyframes live { 50% { opacity: 0; } }
-    .spin { transform-origin: 990px 245px; animation: spin 60s linear infinite; }
+    .spin { transform-origin: 990px 232px; animation: spin 60s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }
     @media (prefers-reduced-motion: reduce) { .live, .cursor, .spin { animation: none; } }"""
     orbit_labels = "\n".join(
         f'<g><circle cx="{x}" cy="{y}" r="3.5" fill="{ACCENT2}"/><text class="mono" x="{x + (12 if a == "start" else -12)}" y="{y + 4}" '
         f'text-anchor="{a}" font-size="11.5" letter-spacing="2" fill="{SOFT}">{t}</text></g>'
-        for t, x, y, a in [("YOUTUBE", 856, 110, "end"), ("AI", 1158, 160, "start"), ("DATA", 1124, 379, "start"), ("TEDx", 812, 300, "end")])
+        for t, x, y, a in [("YOUTUBE", 866, 108, "end"), ("AI", 1142, 145, "start"), ("DATA", 1133, 332, "start"), ("TEDx", 821, 277, "end")])
     body = f"""
     <rect width="1200" height="520" fill="url(#warm)"/>
     <rect x="760" width="440" height="470" fill="url(#grid)" opacity=".8"/>
@@ -136,20 +138,25 @@ def hero():
       <text class="sans" x="62" y="418" font-size="18" fill="{SOFT}">I build software and AI systems, and teach computer science free on YouTube.</text>
     </g>
 
-    <circle cx="990" cy="245" r="200" fill="url(#halo)"/>
+    <circle cx="990" cy="232" r="190" fill="url(#halo)"/>
+    <path d="M760 318 C 810 312, 850 300, 885 292" fill="none" stroke="{ACCENT}" stroke-opacity=".45"/>
     <g class="spin">
-      <circle cx="990" cy="245" r="190" fill="none" stroke="{ACCENT}" stroke-opacity=".28" stroke-dasharray="2 6"/>
-      <circle cx="990" cy="55" r="4" fill="{ACCENT2}"/>
+      <circle cx="990" cy="232" r="175" fill="none" stroke="{ACCENT}" stroke-opacity=".3" stroke-dasharray="2 6"/>
+      <circle cx="990" cy="57" r="4" fill="{ACCENT2}"/>
     </g>
-    <circle cx="990" cy="245" r="158" fill="none" stroke="{ACCENT}" stroke-opacity=".18"/>
+    <circle cx="990" cy="232" r="140" fill="none" stroke="{ACCENT}" stroke-opacity=".2"/>
     {orbit_labels}
-    <path d="{ARCH}" transform="translate(12 12)" fill="none" stroke="{ACCENT}" stroke-opacity=".45"/>
+    <path d="M1105 215 V380 H895" fill="none" stroke="{GOLD}" stroke-opacity=".75"/>
+    <path d="M884 282 H870 V304" fill="none" stroke="{ACCENT2}" stroke-opacity=".7"/>
+    <path d="M1092 392 H1116 V370" fill="none" stroke="{GOLD}" stroke-opacity=".6"/>
     <g clip-path="url(#photo)">
-      <image href="data:image/webp;base64,{photo}" x="665" y="5" width="520" height="520"/>
-      <rect x="865" y="70" width="250" height="330" fill="url(#fade)"/>
+      <image href="data:image/webp;base64,{photo}" x="615" y="-21" width="600" height="600"/>
+      <rect x="885" y="100" width="210" height="270" fill="url(#tint)" style="mix-blend-mode:multiply"/>
+      <rect x="885" y="100" width="210" height="270" fill="{DEEP}" fill-opacity=".06"/>
+      <rect x="885" y="100" width="210" height="270" fill="url(#fade)"/>
     </g>
-    <path d="{ARCH}" fill="none" stroke="{ACCENT2}" stroke-opacity=".7" stroke-width="1.5"/>
-    <g transform="translate(874 418)">
+    <path d="{ARCH}" fill="none" stroke="{ACCENT2}" stroke-opacity=".55"/>
+    <g transform="translate(874 396)">
       <rect width="232" height="32" rx="16" fill="{BG0}" fill-opacity=".7" stroke="{LINE}"/>
       <circle class="live" cx="18" cy="16" r="4.5" fill="{RED}"/>
       <text class="mono" x="32" y="21" font-size="12.5" fill="{FG}">youtube.com/@StartPracticing</text>
