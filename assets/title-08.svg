@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="08 Connect: Let&#x27;s make something worth explaining.">
-  <title>08 Connect: Let&#x27;s make something worth explaining.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="08 Supporters: The people who keep it free.">
+  <title>08 Supporters: The people who keep it free.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A1034"/><stop offset="1" stop-color="#14081B"/></linearGradient>
     <radialGradient id="glow" cx="85%" cy="20%" r="70%"><stop offset="0" stop-color="#8E2C85" stop-opacity=".7"/><stop offset="1" stop-color="#8E2C85" stop-opacity="0"/></radialGradient>
@@ -26,9 +26,9 @@
     <rect width="1200" height="128" fill="url(#bg)"/>
     <rect width="1200" height="128" fill="url(#glow)"/>
 
-    <g class="in"><text class="mono" x="40" y="38" font-size="13" letter-spacing="3" fill="#E39BDF"><tspan fill="#F6D3F0">08</tspan>   CONNECT</text></g>
-    <g class="in d1"><text class="serif" x="38" y="88" font-size="44" font-weight="300" letter-spacing="-1" fill="#FBF2F8">Let&#x27;s make something <tspan font-style="italic" fill="#F6D3F0">worth explaining.</tspan></text></g>
-    <g class="in d2"><text class="mono" x="1160" y="38" text-anchor="end" font-size="12" letter-spacing="2.4" fill="#CDB2CC">TALKS · COLLABS</text></g>
+    <g class="in"><text class="mono" x="40" y="38" font-size="13" letter-spacing="3" fill="#E39BDF"><tspan fill="#F6D3F0">08</tspan>   SUPPORTERS</text></g>
+    <g class="in d1"><text class="serif" x="38" y="88" font-size="44" font-weight="300" letter-spacing="-1" fill="#FBF2F8">The people who keep it <tspan font-style="italic" fill="#F6D3F0">free.</tspan></text></g>
+    <g class="in d2"><text class="mono" x="1160" y="38" text-anchor="end" font-size="12" letter-spacing="2.4" fill="#CDB2CC">GITHUB SPONSORS</text></g>
     <path class="draw" d="M40 108 H1160" stroke="url(#rule)"/>
     <circle cx="40" cy="108" r="7" fill="url(#pulse)" opacity="0">
       <animate attributeName="cx" values="40;1160" dur="6s" begin="2.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>

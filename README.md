@@ -7,6 +7,7 @@
   <a href="https://arfin-parween.github.io/"><img src="https://img.shields.io/badge/Website-arfin--parween.github.io-8E2C85?style=for-the-badge&labelColor=14081B&logo=githubpages&logoColor=F6F2FA" alt="Personal website"></a>
   <a href="https://www.linkedin.com/in/arfin-parween/"><img src="https://img.shields.io/badge/LinkedIn-arfin--parween-8E2C85?style=for-the-badge&labelColor=14081B&logo=linkedin&logoColor=F6F2FA" alt="LinkedIn profile"></a>
   <a href="https://topmate.io/arfinparween"><img src="https://img.shields.io/badge/Mentoring-Topmate-8E2C85?style=for-the-badge&labelColor=14081B&logo=googlemeet&logoColor=F6F2FA" alt="Book a mentoring session on Topmate"></a>
+  <a href="https://github.com/sponsors/arfin-parween"><img src="https://img.shields.io/badge/Sponsor-GitHub_Sponsors-8E2C85?style=for-the-badge&labelColor=14081B&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor me on GitHub Sponsors"></a>
 </p>
 
 <img src="assets/title-01.svg" width="100%" alt="01 About: Hello, I'm Arfin.">
@@ -62,7 +63,22 @@
 <img src="assets/title-07.svg" width="100%" alt="07 Commit log: A year of building.">
 <img src="assets/commit-log.svg" width="100%" alt="My GitHub contributions over the past year, with totals, active days, longest streak and busiest day, and a snake that eats the squares. Re-rendered daily.">
 
-<img src="assets/title-08.svg" width="100%" alt="08 Connect: Let's make something worth explaining.">
+<img src="assets/title-08.svg" width="100%" alt="08 Supporters: The people who keep it free.">
+
+<p align="center">
+  My lessons and tools are free for everyone. These people help keep it that way. Thank you! 💖
+</p>
+
+<!-- Supporters: add each sponsor as a line below, e.g. <a href="https://github.com/USERNAME"><img src="https://github.com/USERNAME.png" width="56" height="56" alt="USERNAME"></a> -->
+<p align="center">
+  <em>Be my first supporter. Your name goes right here.</em>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sponsors/arfin-parween"><img src="https://img.shields.io/badge/Sponsor-arfin--parween-8E2C85?style=for-the-badge&labelColor=14081B&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor arfin-parween on GitHub Sponsors"></a>
+</p>
+
+<img src="assets/title-09.svg" width="100%" alt="09 Connect: Let's make something worth explaining.">
 
 <p align="center">
   <a href="mailto:wbstartpracticing@gmail.com"><img src="https://img.shields.io/badge/Email-wbstartpracticing@gmail.com-8E2C85?style=for-the-badge&labelColor=14081B&logo=gmail&logoColor=F6F2FA" alt="Email wbstartpracticing@gmail.com"></a>

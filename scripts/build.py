@@ -418,7 +418,8 @@ if __name__ == "__main__":
         (5, "Experience", "Where I've", "worked.", "career"),
         (6, "Toolkit", "The tools I", "reach for.", "stack"),
         (7, "Commit log", "A year of", "building.", "updated daily"),
-        (8, "Connect", "Let's make something", "worth explaining.", "talks · collabs"),
+        (8, "Supporters", "The people who keep it", "free.", "github sponsors"),
+        (9, "Connect", "Let's make something", "worth explaining.", "talks · collabs"),
     ]:
         title(n, k, p, it, r)
     about()
