@@ -344,7 +344,7 @@ def skills_visual():
 def oss_visual():
     rows = [("MERGED", "opensearch-project/opensearch-mcp-server-py", "#357"),
             ("IN REVIEW", "simonw/llm", "#2006"),
-            ("IN REVIEW", "apache/airflow", "#78101")]
+            ("MERGED", "apache/airflow", "#78101")]
     out = []
     for i, (st, repo, pr) in enumerate(rows):
         y = 70 + i * 86
@@ -412,14 +412,10 @@ if __name__ == "__main__":
     hero()
     for n, k, p, it, r in [
         (1, "About", "Hello, I'm", "Arfin.", "who I am"),
-        (2, "Recognition", "On the", "record.", "numbers, not adjectives"),
-        (3, "Teaching", "Hard subjects,", "made simple.", "start practicing"),
-        (4, "Selected work", "Things I've", "built.", "projects"),
-        (5, "Experience", "Where I've", "worked.", "career"),
-        (6, "Toolkit", "The tools I", "reach for.", "stack"),
-        (7, "Commit log", "A year of", "building.", "updated daily"),
-        (8, "Supporters", "The people who keep it", "free.", "github sponsors"),
-        (9, "Connect", "Let's make something", "worth explaining.", "talks · collabs"),
+        (2, "Teaching", "Hard subjects,", "made simple.", "start practicing"),
+        (3, "Selected work", "Things I've", "built.", "projects"),
+        (4, "Supporters", "The people who keep it", "free.", "github sponsors"),
+        (5, "Connect", "Let's make something", "worth explaining.", "talks · collabs"),
     ]:
         title(n, k, p, it, r)
     about()
@@ -444,10 +440,10 @@ if __name__ == "__main__":
     project("project-oss.svg", "03 · OPEN SOURCE", "Upstream contributions",
             "Fixes sent to the tools I use every day.",
             "docs, packaging and Unicode fixes for AI and data tooling",
-            [("1", "merged"), ("2", "in review"), ("3", "projects")],
+            [("2", "merged"), ("1", "in review"), ("3", "projects")],
             ["OpenSearch MCP", "llm", "Apache Airflow"], oss_visual(),
-            "Open source: merged PR #357 to opensearch-project/opensearch-mcp-server-py; PRs in review to simonw/llm (#2006) "
-            "and apache/airflow (#78101).")
+            "Open source: merged PRs to opensearch-project/opensearch-mcp-server-py (#357) and apache/airflow (#78101); "
+            "PR in review to simonw/llm (#2006).")
     experience()
     toolkit()
     footer()

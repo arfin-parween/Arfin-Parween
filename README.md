@@ -13,15 +13,12 @@
 <img src="assets/title-01.svg" width="100%" alt="01 About: Hello, I'm Arfin.">
 <img src="assets/about.svg" width="100%" alt="Software engineer at Ielektron Technologies on Gen-7 self-driving software for a Mercedes-Benz client, built on NVIDIA. Previously two years at TCS on data platforms for Nielsen Media and Disney+ Hotstar. Runs Start Practicing on YouTube. TEDxKARE and Microsoft Reactor speaker. Topmate mentor rated 4.6 out of 5.">
 
-<img src="assets/title-02.svg" width="100%" alt="02 Recognition: On the record.">
-<img src="assets/recognition.svg" width="100%" alt="300K+ YouTube subscribers with a Silver Play Button; TEDxKARE talk, October 2026; Topmate mentor rated 4.6 out of 5 from 26 reviews; SQL 50 LeetCode repo with 72 stars.">
-
 <p align="center">
   <a href="https://www.ted.com/tedx/events/68505"><img src="https://img.shields.io/badge/TEDx-TEDxKARE_2026-4E1C55?style=for-the-badge&labelColor=14081B&logo=ted&logoColor=FF5A52" alt="TEDxKARE event page"></a>
   <a href="https://medium.com/@arfinparween"><img src="https://img.shields.io/badge/Medium-Articles-4E1C55?style=for-the-badge&labelColor=14081B&logo=medium&logoColor=F6F2FA" alt="Articles on Medium"></a>
 </p>
 
-<img src="assets/title-03.svg" width="100%" alt="03 Teaching: Hard subjects, made simple.">
+<img src="assets/title-02.svg" width="100%" alt="02 Teaching: Hard subjects, made simple.">
 <a href="https://www.youtube.com/@StartPracticing/playlists"><img src="assets/teaching.svg" width="100%" alt="Start Practicing playlists by lesson count: Operation Research 90, Data Structures and Algorithms 69, Numerical Methods 68, LeetCode Top SQL 50, Operating Systems 33, Probability 25, Recurrence Relations 14, MS Excel 14, Time and Space Complexity 11."></a>
 
 <p align="center">
@@ -30,7 +27,7 @@
   <a href="https://www.youtube.com/@StartPracticing/playlists"><img src="https://img.shields.io/badge/Watch-All_playlists-4E1C55?style=for-the-badge&labelColor=14081B&logo=youtube&logoColor=FF5A52" alt="All Start Practicing playlists"></a>
 </p>
 
-<img src="assets/title-04.svg" width="100%" alt="04 Selected work: Things I've built.">
+<img src="assets/title-03.svg" width="100%" alt="03 Selected work: Things I've built.">
 
 <a href="https://github.com/arfin-parween/proactive-ai-companion"><img src="assets/project-companion.svg" width="100%" alt="Proactive AI Companion: a chat companion that messages you first, four check-ins a day, one follow-up after five minutes and then stops. FastAPI, SQLAlchemy, Llama 3.3, PWA push notifications."></a>
 <p align="center">
@@ -47,23 +44,14 @@
   <a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="https://img.shields.io/badge/All_skills-30--days--of--claude--skills-8E2C85?style=flat-square&labelColor=14081B&logo=github" alt="All 30 skills"></a>
 </p>
 
-<img src="assets/project-oss.svg" width="100%" alt="Open source: merged PR #357 to opensearch-mcp-server-py; PRs in review to simonw/llm and apache/airflow.">
+<p align="center"><strong>Open source contributions</strong></p>
 <p align="center">
   <a href="https://github.com/opensearch-project/opensearch-mcp-server-py/pull/357"><img src="https://img.shields.io/badge/Merged-opensearch--mcp_%23357-8E2C85?style=flat-square&labelColor=14081B&logo=github" alt="Merged PR to opensearch-mcp-server-py"></a>
   <a href="https://github.com/simonw/llm/pull/2006"><img src="https://img.shields.io/badge/PR-simonw%2Fllm_%232006-4E1C55?style=flat-square&labelColor=14081B&logo=github" alt="PR to simonw/llm"></a>
-  <a href="https://github.com/apache/airflow/pull/78101"><img src="https://img.shields.io/badge/PR-apache%2Fairflow_%2378101-4E1C55?style=flat-square&labelColor=14081B&logo=github" alt="PR to apache/airflow"></a>
+  <a href="https://github.com/apache/airflow/pull/78101"><img src="https://img.shields.io/badge/Merged-apache%2Fairflow_%2378101-8E2C85?style=flat-square&labelColor=14081B&logo=github" alt="Merged PR to apache/airflow"></a>
 </p>
 
-<img src="assets/title-05.svg" width="100%" alt="05 Experience: Where I've worked.">
-<img src="assets/experience.svg" width="100%" alt="Software Engineer at Ielektron Technologies since November 2024; mentor on Topmate since June 2024; Assistant System Engineer at TCS, October 2021 to October 2023; B.Tech in Computer Science, 2017 to 2021.">
-
-<img src="assets/title-06.svg" width="100%" alt="06 Toolkit: The tools I reach for.">
-<img src="assets/toolkit.svg" width="100%" alt="Languages: Python, Java, Scala, SQL. Data: Spark, PySpark, Airflow, Hadoop, PostgreSQL. AI: LLMs, fine-tuning, agents, Claude skills, Llama 3.3. Backend and cloud: FastAPI, SQLAlchemy, AWS, Linux, Git.">
-
-<img src="assets/title-07.svg" width="100%" alt="07 Commit log: A year of building.">
-<img src="assets/commit-log.svg" width="100%" alt="My GitHub contributions over the past year, with totals, active days, longest streak and busiest day, and a snake that eats the squares. Re-rendered daily.">
-
-<img src="assets/title-08.svg" width="100%" alt="08 Supporters: The people who keep it free.">
+<img src="assets/title-04.svg" width="100%" alt="04 Supporters: The people who keep it free.">
 
 <p align="center">
   My lessons and tools are free for everyone. These people help keep it that way. Thank you! 💖
@@ -78,7 +66,7 @@
   <a href="https://github.com/sponsors/arfin-parween"><img src="https://img.shields.io/badge/Sponsor-arfin--parween-8E2C85?style=for-the-badge&labelColor=14081B&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor arfin-parween on GitHub Sponsors"></a>
 </p>
 
-<img src="assets/title-09.svg" width="100%" alt="09 Connect: Let's make something worth explaining.">
+<img src="assets/title-05.svg" width="100%" alt="05 Connect: Let's make something worth explaining.">
 
 <p align="center">
   <a href="mailto:wbstartpracticing@gmail.com"><img src="https://img.shields.io/badge/Email-wbstartpracticing@gmail.com-8E2C85?style=for-the-badge&labelColor=14081B&logo=gmail&logoColor=F6F2FA" alt="Email wbstartpracticing@gmail.com"></a>
