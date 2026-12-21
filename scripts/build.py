@@ -13,7 +13,7 @@ OUT = ROOT / "assets"
 
 # ---------------------------------------------------------------- DATA
 SUBSCRIBERS = "300K+"
-SKILLS_SHIPPED = 5          # days of the 30 Days of Claude Skills series that are live
+SKILLS_SHIPPED = 30         # days of the 30 Days of Claude Skills series that are live
 PLAYLISTS = [               # (name, lessons) from the Start Practicing channel
     ("Operation Research", 90),
     ("Data Structures & Algorithms", 69),
@@ -337,7 +337,7 @@ def skills_visual():
         anim = (f'<animate attributeName="fill-opacity" values="1;.55;1" dur="2.4s" begin="{i * .2:.1f}s" repeatCount="indefinite"/>' if lit else "")
         cells.append(f'<rect x="{x}" y="{y}" width="50" height="42" rx="8" fill="{ACCENT if lit else ROW}" stroke="{LINE}">{anim}</rect>'
                      f'<text class="mono" x="{x + 25}" y="{y + 26}" text-anchor="middle" font-size="12" fill="{"#190D33" if lit else SOFT}">{i + 1}</text>')
-    cells.append(f'<text class="mono" x="770" y="346" font-size="12" letter-spacing="2" fill="{SOFT}">DAY {SKILLS_SHIPPED} OF 30 SHIPPED</text>')
+    cells.append(f'<text class="mono" x="770" y="346" font-size="12" letter-spacing="2" fill="{SOFT}">{"ALL 30 SHIPPED" if SKILLS_SHIPPED == 30 else f"DAY {SKILLS_SHIPPED} OF 30 SHIPPED"}</text>')
     return "\n".join(cells)
 
 
@@ -430,12 +430,12 @@ if __name__ == "__main__":
             "of silence and then stops. Remembers conversation history and sends push notifications via an installable PWA. "
             "FastAPI, SQLAlchemy, Llama 3.3.")
     project("project-skills.svg", "02 · AI TOOLING · DEC 2026", "30 Days of Claude Skills",
-            "One new Claude skill a day, each fixing one thing AI gets wrong.",
+            "Thirty Claude skills, each fixing one thing AI gets wrong.",
             "every skill ships a runnable script + a before/after demo",
             [("8,188 → 0", "wrong orders"), ("$725 → $152", "daily AI bill"), ("10 → 0", "time-zone fails")],
             ["Python", "Claude Code", "Skills", "Testing"], skills_visual(),
-            "30 Days of Claude Skills: one Claude skill a day. tests-that-bite, bill-shock, penny-drift, migration-rehearsal and "
-            "works-in-my-timezone. penny-drift took 8,188 of 10,000 wrong orders to 0; bill-shock cut a $725 day to $152; "
+            "30 Days of Claude Skills: all 30 skills shipped, from tests-that-bite to own-medicine. "
+            "penny-drift took 8,188 of 10,000 wrong orders to 0; bill-shock cut a $725 day to $152; "
             "works-in-my-timezone took 10 failing time-zone runs to 0.")
     project("project-oss.svg", "03 · OPEN SOURCE", "Upstream contributions",
             "Fixes sent to the tools I use every day.",

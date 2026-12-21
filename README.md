@@ -34,15 +34,45 @@
   <a href="https://github.com/arfin-parween/proactive-ai-companion"><img src="https://img.shields.io/badge/Repository-proactive--ai--companion-4E1C55?style=for-the-badge&labelColor=14081B&logo=github&logoColor=F6F2FA" alt="Proactive AI Companion repository"></a>
 </p>
 
-<a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="assets/project-skills.svg" width="100%" alt="30 Days of Claude Skills: one Claude skill a day, each with a runnable before-and-after demo."></a>
+<a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="assets/project-skills.svg" width="100%" alt="30 Days of Claude Skills: all 30 skills shipped, each with a runnable before-and-after demo."></a>
+<p align="center">
+  <a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="https://img.shields.io/badge/All_skills-30--days--of--claude--skills-8E2C85?style=flat-square&labelColor=14081B&logo=github" alt="All 30 skills"></a>
+</p>
+<details>
+<summary><strong>See all 30 skills</strong></summary>
 <p align="center">
   <a href="https://github.com/arfin-parween/tests-that-bite"><img src="https://img.shields.io/badge/Day_1-tests--that--bite-4E1C55?style=flat-square&labelColor=14081B" alt="Day 1: tests-that-bite"></a>
   <a href="https://github.com/arfin-parween/bill-shock"><img src="https://img.shields.io/badge/Day_2-bill--shock-4E1C55?style=flat-square&labelColor=14081B" alt="Day 2: bill-shock"></a>
   <a href="https://github.com/arfin-parween/penny-drift"><img src="https://img.shields.io/badge/Day_3-penny--drift-4E1C55?style=flat-square&labelColor=14081B" alt="Day 3: penny-drift"></a>
   <a href="https://github.com/arfin-parween/migration-rehearsal"><img src="https://img.shields.io/badge/Day_4-migration--rehearsal-4E1C55?style=flat-square&labelColor=14081B" alt="Day 4: migration-rehearsal"></a>
   <a href="https://github.com/arfin-parween/works-in-my-timezone"><img src="https://img.shields.io/badge/Day_5-works--in--my--timezone-4E1C55?style=flat-square&labelColor=14081B" alt="Day 5: works-in-my-timezone"></a>
-  <a href="https://github.com/arfin-parween/30-days-of-claude-skills"><img src="https://img.shields.io/badge/All_skills-30--days--of--claude--skills-8E2C85?style=flat-square&labelColor=14081B&logo=github" alt="All 30 skills"></a>
+  <a href="https://github.com/arfin-parween/worth-the-weight"><img src="https://img.shields.io/badge/Day_6-worth--the--weight-4E1C55?style=flat-square&labelColor=14081B" alt="Day 6: worth-the-weight"></a>
+  <a href="https://github.com/arfin-parween/when-it-breaks"><img src="https://img.shields.io/badge/Day_7-when--it--breaks-4E1C55?style=flat-square&labelColor=14081B" alt="Day 7: when-it-breaks"></a>
+  <a href="https://github.com/arfin-parween/logs-at-3am"><img src="https://img.shields.io/badge/Day_8-logs--at--3am-4E1C55?style=flat-square&labelColor=14081B" alt="Day 8: logs-at-3am"></a>
+  <a href="https://github.com/arfin-parween/form-sense"><img src="https://img.shields.io/badge/Day_9-form--sense-4E1C55?style=flat-square&labelColor=14081B" alt="Day 9: form-sense"></a>
+  <a href="https://github.com/arfin-parween/breaking-news"><img src="https://img.shields.io/badge/Day_10-breaking--news-4E1C55?style=flat-square&labelColor=14081B" alt="Day 10: breaking-news"></a>
+  <a href="https://github.com/arfin-parween/ten-rows"><img src="https://img.shields.io/badge/Day_11-ten--rows-4E1C55?style=flat-square&labelColor=14081B" alt="Day 11: ten-rows"></a>
+  <a href="https://github.com/arfin-parween/green-once"><img src="https://img.shields.io/badge/Day_12-green--once-4E1C55?style=flat-square&labelColor=14081B" alt="Day 12: green-once"></a>
+  <a href="https://github.com/arfin-parween/eyes-closed"><img src="https://img.shields.io/badge/Day_13-eyes--closed-4E1C55?style=flat-square&labelColor=14081B" alt="Day 13: eyes-closed"></a>
+  <a href="https://github.com/arfin-parween/thirty-chars"><img src="https://img.shields.io/badge/Day_14-thirty--chars-4E1C55?style=flat-square&labelColor=14081B" alt="Day 14: thirty-chars"></a>
+  <a href="https://github.com/arfin-parween/at-once"><img src="https://img.shields.io/badge/Day_15-at--once-4E1C55?style=flat-square&labelColor=14081B" alt="Day 15: at-once"></a>
+  <a href="https://github.com/arfin-parween/slow-leak"><img src="https://img.shields.io/badge/Day_16-slow--leak-4E1C55?style=flat-square&labelColor=14081B" alt="Day 16: slow-leak"></a>
+  <a href="https://github.com/arfin-parween/every-row"><img src="https://img.shields.io/badge/Day_17-every--row-4E1C55?style=flat-square&labelColor=14081B" alt="Day 17: every-row"></a>
+  <a href="https://github.com/arfin-parween/charged-twice"><img src="https://img.shields.io/badge/Day_18-charged--twice-4E1C55?style=flat-square&labelColor=14081B" alt="Day 18: charged-twice"></a>
+  <a href="https://github.com/arfin-parween/every-deploy"><img src="https://img.shields.io/badge/Day_19-every--deploy-4E1C55?style=flat-square&labelColor=14081B" alt="Day 19: every-deploy"></a>
+  <a href="https://github.com/arfin-parween/stay-put"><img src="https://img.shields.io/badge/Day_20-stay--put-4E1C55?style=flat-square&labelColor=14081B" alt="Day 20: stay-put"></a>
+  <a href="https://github.com/arfin-parween/one-slow-call"><img src="https://img.shields.io/badge/Day_21-one--slow--call-4E1C55?style=flat-square&labelColor=14081B" alt="Day 21: one-slow-call"></a>
+  <a href="https://github.com/arfin-parween/longer-in-german"><img src="https://img.shields.io/badge/Day_22-longer--in--german-4E1C55?style=flat-square&labelColor=14081B" alt="Day 22: longer-in-german"></a>
+  <a href="https://github.com/arfin-parween/hundred-misses"><img src="https://img.shields.io/badge/Day_23-hundred--misses-4E1C55?style=flat-square&labelColor=14081B" alt="Day 23: hundred-misses"></a>
+  <a href="https://github.com/arfin-parween/excel-ate-it"><img src="https://img.shields.io/badge/Day_24-excel--ate--it-4E1C55?style=flat-square&labelColor=14081B" alt="Day 24: excel-ate-it"></a>
+  <a href="https://github.com/arfin-parween/mid-rollout"><img src="https://img.shields.io/badge/Day_25-mid--rollout-4E1C55?style=flat-square&labelColor=14081B" alt="Day 25: mid-rollout"></a>
+  <a href="https://github.com/arfin-parween/half-written"><img src="https://img.shields.io/badge/Day_26-half--written-4E1C55?style=flat-square&labelColor=14081B" alt="Day 26: half-written"></a>
+  <a href="https://github.com/arfin-parween/not-yours"><img src="https://img.shields.io/badge/Day_27-not--yours-4E1C55?style=flat-square&labelColor=14081B" alt="Day 27: not-yours"></a>
+  <a href="https://github.com/arfin-parween/never-restored"><img src="https://img.shields.io/badge/Day_28-never--restored-4E1C55?style=flat-square&labelColor=14081B" alt="Day 28: never-restored"></a>
+  <a href="https://github.com/arfin-parween/last-save-wins"><img src="https://img.shields.io/badge/Day_29-last--save--wins-4E1C55?style=flat-square&labelColor=14081B" alt="Day 29: last-save-wins"></a>
+  <a href="https://github.com/arfin-parween/own-medicine"><img src="https://img.shields.io/badge/Day_30-own--medicine-4E1C55?style=flat-square&labelColor=14081B" alt="Day 30: own-medicine"></a>
 </p>
+</details>
 
 <p align="center"><strong>Open source contributions</strong></p>
 <p align="center">
