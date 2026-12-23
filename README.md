@@ -1,10 +1,10 @@
-<a href="https://arfin-parween.github.io/">
+<a href="https://arfinparween.com/">
   <img src="assets/hero-v2.svg" width="100%" alt="Arfin Parween: software and AI engineer in Bengaluru, YouTuber with 300K+ subscribers on Start Practicing, TEDx speaker.">
 </a>
 
 <p align="center">
   <a href="https://www.youtube.com/@StartPracticing"><img src="https://img.shields.io/badge/YouTube-Start_Practicing-8E2C85?style=for-the-badge&labelColor=14081B&logo=youtube&logoColor=FF5A52" alt="YouTube channel Start Practicing"></a>
-  <a href="https://arfin-parween.github.io/"><img src="https://img.shields.io/badge/Website-arfin--parween.github.io-8E2C85?style=for-the-badge&labelColor=14081B&logo=githubpages&logoColor=F6F2FA" alt="Personal website"></a>
+  <a href="https://arfinparween.com/"><img src="https://img.shields.io/badge/Website-arfinparween.com-8E2C85?style=for-the-badge&labelColor=14081B&logo=githubpages&logoColor=F6F2FA" alt="Personal website"></a>
   <a href="https://www.linkedin.com/in/arfin-parween/"><img src="https://img.shields.io/badge/LinkedIn-arfin--parween-8E2C85?style=for-the-badge&labelColor=14081B&logo=linkedin&logoColor=F6F2FA" alt="LinkedIn profile"></a>
   <a href="https://topmate.io/arfinparween"><img src="https://img.shields.io/badge/Mentoring-Topmate-8E2C85?style=for-the-badge&labelColor=14081B&logo=googlemeet&logoColor=F6F2FA" alt="Book a mentoring session on Topmate"></a>
   <a href="https://github.com/sponsors/arfin-parween"><img src="https://img.shields.io/badge/Sponsor-GitHub_Sponsors-8E2C85?style=for-the-badge&labelColor=14081B&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor me on GitHub Sponsors"></a>
@@ -107,6 +107,6 @@
   <a href="https://topmate.io/arfinparween"><img src="https://img.shields.io/badge/Topmate-Book_a_call-8E2C85?style=for-the-badge&labelColor=14081B&logo=googlemeet&logoColor=F6F2FA" alt="Topmate"></a>
 </p>
 
-<a href="https://arfin-parween.github.io/">
+<a href="https://arfinparween.com/">
   <img src="assets/footer.svg" width="100%" alt="If you can't explain it simply, you don't understand it well enough. Arfin: learn it, build it, explain it.">
 </a>
